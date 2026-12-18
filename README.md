@@ -86,3 +86,6 @@ V6.9.1 archived as `v6.9.1-archive`. Moved the existing brand and credential eco
 
 ### V6.11 — integrated engineering animated icons
 V6.10 archived in `v6.10-archive`. Replaced the homepage integrated-engineering photograph and service rows with six large orbital service icons and short clickable labels. Decorative rings and icon motion run once on entry, under five seconds including staggering, respect reduced motion and do not represent statistics or service reliability. Six columns on large desktop, three on tablet, two on phones. Service navigation and portfolio CTA remain functional; no other visible section is modified.
+
+### V6.12 — ambient orbital motion and hero proof
+V6.11 archived as `v6.11-archive`. Six engineering symbols now float continuously and their rings orbit independently while in view; they pause offscreen, in a background tab, on the user's pause control, or when reduced motion is requested. No fabricated performance data. Hero retains its brand artwork and headline, adds the published 15+ years of experience in Nicaragua and clarifies design, installation and support. All other content remains unchanged.

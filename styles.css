@@ -1319,3 +1319,37 @@ body:has(.hero) .hero{background:#090f17}
  .orbit-footer .button{max-width:100%;width:auto}
 }
 @media(prefers-reduced-motion:reduce){.orbit-grid .orbit-glyph,.orbit-grid .orbit-ring{animation:none!important;transition:none!important}.orbit-core{transition:none!important;transform:none!important}}
+
+/* V6.12 — more living motion, independently paced and pausable. */
+.orbit-grid.orbit-ready .orbit-glyph{animation:orbit-hover var(--float-speed,5.2s) ease-in-out infinite;animation-delay:var(--float-delay,0s);animation-play-state:paused}
+.orbit-grid.orbit-ready .orbit-ring{animation:orbit-rotate var(--ring-speed,10s) linear infinite;animation-delay:var(--ring-delay,0s);animation-play-state:paused}
+.orbit-grid.orbit-ready.orbit-visible .orbit-glyph,.orbit-grid.orbit-ready.orbit-visible .orbit-ring{animation-play-state:running}
+.orbit-service:nth-child(2){--float-speed:5.8s;--float-delay:-1.5s;--ring-speed:11s;--ring-delay:-2s}
+.orbit-service:nth-child(3){--float-speed:4.7s;--float-delay:-2.4s;--ring-speed:8s;--ring-delay:-4s}
+.orbit-service:nth-child(4){--float-speed:6s;--float-delay:-.7s;--ring-speed:12s;--ring-delay:-1s}
+.orbit-service:nth-child(5){--float-speed:5.3s;--float-delay:-3.1s;--ring-speed:9s;--ring-delay:-3s}
+.orbit-service:nth-child(6){--float-speed:5.7s;--float-delay:-1.9s;--ring-speed:11s;--ring-delay:-6s}
+.orbit-service:nth-child(even) .orbit-ring{animation-direction:reverse}
+@keyframes orbit-hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes orbit-rotate{from{transform:rotate(-35deg)}to{transform:rotate(325deg)}}
+.orbit-footer{position:relative;gap:12px;align-items:center}
+.orbit-pause{display:grid;place-items:center;flex:none;width:44px;height:44px;border:1px solid #4e6578;border-radius:50%;background:transparent;color:#b9d9f2;cursor:pointer}
+.orbit-pause[hidden]{display:none}
+.orbit-pause:hover,.orbit-pause:focus-visible{border-color:#83c3ff;color:#fff}
+.orbit-pause:focus-visible{outline:2px solid #83c3ff;outline-offset:3px}
+.orbit-pause .orbit-play-mark,.orbit-pause[aria-pressed=true] .orbit-pause-mark{display:none}
+.orbit-pause[aria-pressed=true] .orbit-play-mark{display:block}
+@media(min-width:651px){.orbit-pause{position:absolute;right:0}}
+@media(max-width:650px){.orbit-footer .button{min-width:0;flex:0 1 auto}.orbit-pause{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.orbit-grid.orbit-ready .orbit-glyph,.orbit-grid.orbit-ready .orbit-ring{animation:none!important}.orbit-pause{display:none!important}}
+/* The proof line uses the published experience figure without adding a promotional badge. */
+body:has(.hero) .hero .hero-credibility{font-size:.95rem;font-weight:650;line-height:1.35;color:#9dcbff;margin:0 0 12px;letter-spacing:.01em}
+@media(min-width:651px){
+ body:has(.hero) .hero .mobile-hero-logo{margin-bottom:18px}
+ body:has(.hero) .hero-content h1{margin-bottom:18px}
+}
+@media(max-width:650px){
+ body:has(.hero) .hero .hero-credibility{font-size:.81rem;text-align:center;margin:0 auto!important}
+ body:has(.hero) .hero-content{gap:12px;padding-top:65px;padding-bottom:42px}
+ body:has(.hero) .hero .hero-bottom>p{max-width:31ch}
+}
