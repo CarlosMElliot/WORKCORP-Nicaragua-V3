@@ -1,0 +1,34 @@
+/* V6.14.2 — one mobile CTA axis across all public pages. */
+@media(max-width:650px){
+  /* Keep the logo and hamburger on inner pages; the homepage keeps its floating menu. */
+  .header .nav-cta{display:none!important}
+  .header nav .home-menu-diagnostic{
+    display:block;
+    padding:14px 12px;
+    background:var(--blue);
+    color:#fff;
+    margin-top:8px;
+    text-align:center;
+    font-weight:700;
+    min-height:44px;
+  }
+  .header nav .home-menu-diagnostic:focus-visible{outline-offset:2px}
+  /* Center the actual button boxes, not only their lettering.
+     Auto inline margins also center flex children whose base alignment is flex-start. */
+  main .button{
+    align-self:center!important;
+    justify-self:center!important;
+    margin-inline:auto!important;
+    justify-content:center!important;
+    text-align:center!important;
+    max-width:100%;
+  }
+  .showcase-case-actions{
+    align-items:center;
+    justify-content:center;
+  }
+  .showcase-case-actions>.button{
+    width:auto;
+    max-width:100%;
+  }
+}
