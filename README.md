@@ -62,3 +62,6 @@ V6.1 archived on `v6.1-archive`. Closing diagnostic button now inherits the same
 
 ### V6.3 — Credential issuer logos
 V6.2 archived on `v6.2-archive`. Replaced generic certificate icons with issuer marks extracted from page 23 of the supplied corporate portfolio, reusing the Hikvision asset for its two distinct credentials. Open Ingeniería is the documented NFPA 101 course provider; the course is not represented as an NFPA-issued certification. Preserved the credential wording, evidence link, aligned responsive grid and original mark proportions. Credential currency remains subject to verification.
+
+### V6.4 — centered mobile identity
+V6.3 preserved in `v6.3-archive`. At phone widths the homepage hero has only the authentic centered WORKCORP logo, existing headline and subheadline on a dark photographic backdrop; the sticky header retains the diagnostic CTA and navigation. Centered promotional headings, copy, credential logos, standalone project and journal introductions, and key actions. Retained left alignment for technical descriptions/lists, contact forms, FAQ questions and compact navigation rows. Desktop presentation and content remain unchanged.
