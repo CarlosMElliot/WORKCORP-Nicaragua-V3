@@ -995,3 +995,75 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
  body:has(.hero) .header nav .home-menu-diagnostic{display:block;padding:14px 12px;background:var(--blue);color:#fff;margin-top:8px;text-align:center;font-weight:700}
  body:has(.hero) .hero-content{padding-top:70px;padding-bottom:46px}
 }
+
+/* V6.6 — one centered editorial axis at phone widths.
+   This is intentionally the final mobile alignment layer, including article prose. */
+@media(max-width:650px){
+ /* The homepage hamburger belongs to the hero, not the content beneath it. */
+ body:has(.hero) .header{position:absolute}
+ body main,
+ body main :is(h1,h2,h3,h4,p,figcaption,li,summary,label),
+ body main :is(.text-link,.button,.case-source,.article-row,.related-service,.system-tile,.tile-label,.sector-row>span,.case-detail span,.case-detail strong),
+ .footer .mobile-foot summary{text-align:center!important}
+ body main .eyebrow{justify-content:center!important;align-items:center;max-width:100%;margin-inline:auto!important}
+ body main :is(h1,h2,h3,h4,p,figcaption){margin-inline:auto}
+ body main :is(.button,.text-link,.case-source){justify-content:center!important;align-items:center;gap:10px}
+ body main :is(.article-body,.journal-body,.case-detail,.faq-panel,.service-spec,.diagnostic-steps,.contact-grid form){text-align:center!important}
+ .cta .cta-content{text-align:center!important}
+ .cta .cta-lower{display:grid!important;grid-template-columns:minmax(0,1fr);justify-items:center!important;align-items:center;justify-content:center!important;text-align:center!important;width:100%}
+ .cta .cta-lower>p{width:100%;max-width:34ch;margin:0 auto!important;text-align:center!important}
+ .cta .cta-lower>.button.white{display:inline-flex!important;width:max-content!important;max-width:100%;justify-self:center!important;align-self:center!important;margin:0 auto!important;justify-content:center!important}
+ .case-copy .case-enquiry{justify-content:center!important;gap:12px;text-align:center!important}
+ .case-detail p{align-self:stretch;text-align:center!important}
+ .case-detail strong,.case-detail span{display:block;text-align:center!important;width:100%}
+ .case-detail{justify-items:center}
+ /* Center the title and keep the expansion affordance clear of the text. */
+ .faq-panel summary,.service-spec summary,.mobile-foot summary{display:block;position:relative;min-height:56px;padding:16px 44px!important;text-align:center!important}
+ .faq-panel summary::after,.service-spec summary>span:last-child,.mobile-foot summary::after{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0}
+ .faq-panel details>p{margin:0 auto 20px!important;padding:0 8px}
+ .faq-group h3{text-align:center!important}
+ .service-spec ul{padding:0!important;list-style-position:inside}
+ .service-spec li{padding:8px 0!important;text-align:center!important}
+ .service-spec li:before{position:static;display:inline-block;vertical-align:middle;margin:0 7px 2px 0}
+ .mobile-foot details>div{text-align:center;justify-items:center}
+ /* Self-contained cards are genuinely centered, not just their text. */
+ .portfolio-card{display:flex!important;flex-direction:column;align-items:center!important;gap:8px;padding:18px 12px}
+ .portfolio-card .portfolio-card-top{display:flex;width:auto;align-items:center;justify-content:center;align-self:center}
+ .portfolio-card h2,.portfolio-card>p{width:100%;margin-inline:auto!important}
+ .portfolio-card>.text-link{align-self:center!important;justify-self:center!important;margin-inline:auto!important}
+ .credential-card .credential-logo,.spec-intro>.portfolio-icon{align-self:center;justify-self:center;margin-inline:auto}
+ .spec-intro,.service-landing-hero>div,.service-related{text-align:center}
+ .spec-intro>.text-link,.service-landing-hero .button,.service-back,.article-hero>.text-link,.article-next>.button{margin-inline:auto!important}
+ .service-back{display:flex;width:max-content;max-width:100%}
+ .system-tile{position:relative;display:flex;flex-direction:column;align-items:center!important;justify-content:center;padding:11px 12px;gap:6px;min-height:77px}
+ .system-tile .tile-icon{flex:none;margin-inline:auto}
+ .system-tile .tile-label{flex:none;text-align:center}
+ .system-tile .tile-arrow{position:absolute;inset:8px 4px auto auto}
+ .sector-row{grid-template-columns:minmax(0,1fr);justify-items:center;gap:7px;padding:14px 10px;position:relative}
+ .sector-row img{width:100%;height:110px;object-fit:cover;margin:auto}
+ .sector-row>span{width:100%;text-align:center!important;padding-inline:16px}
+ .sector-row>svg{position:absolute;right:9px;bottom:15px}
+ .related-service{justify-content:center;text-align:center!important}
+ .related-service>span:last-child{margin-left:0}
+ .article-row{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px!important;text-align:center!important;padding:16px 8px!important}
+ .article-row>div{max-width:100%;margin-inline:auto}
+ .article-row>span{margin-inline:auto;font-size:1rem}
+ .article-row>span svg{width:19px;height:19px}
+ .article-body :is(h2,h3,p){text-align:center!important}
+ .article-body :is(ol,ul){text-align:center!important;list-style-position:inside;padding-inline:0}
+ .journal-aside{justify-content:center;text-align:center}
+ .journal-diagram,.journal-diagram figcaption,.diagram-note{text-align:center!important}
+ .journal-diagram .diagram-nodes li{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center!important;gap:8px}
+ .journal-diagram .diagram-icon{margin:0 auto 4px!important}
+ .journal-diagram .diagram-nodes h3,.journal-diagram .diagram-nodes p{margin:0!important;text-align:center!important}
+ .journal-checklist .check-head{flex-direction:column;align-items:center;justify-content:center;text-align:center!important}
+ .journal-checklist li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center!important}
+ .article-next{text-align:center}
+ .diagnostic-steps{border-left:0;border-top:2px solid #0879ff;padding:14px 8px 8px;margin:12px auto 20px;text-align:center!important}
+ .diagnostic-steps ol{padding:0;list-style-position:inside;text-align:center!important}
+ .contact-info>p,.contact-info>h2,.contact-info>h3{margin-inline:auto}
+ .contact-grid form label{display:block;text-align:center!important}
+ /* Typed values and placeholders retain normal input alignment. */
+ .contact-grid :is(input,select,textarea){text-align:left}
+ .contact-grid form .button{width:100%;justify-content:center!important}
+}

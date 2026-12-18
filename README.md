@@ -68,3 +68,6 @@ V6.3 preserved in `v6.3-archive`. At phone widths the homepage hero has only the
 
 ### V6.5 — seamless mobile homepage
 V6.4 archived in `v6.4-archive`. On phone widths the homepage no longer has a separate header bar, duplicate brand logo, or diagnostic button. A single floating, keyboard-accessible hamburger overlays the hero with its existing menu, including a direct free diagnostic link. The menu stays accessible when scrolling. Desktop and internal page navigation remain unchanged.
+
+### V6.6 — complete mobile center alignment
+V6.5 archived as `v6.5-archive`. Unified mobile centering for all page copy, article prose, buttons, labels, FAQs, certification and service cards, case-study details, diagrams, checklist icons and contact content. Input values remain left-aligned for typing; expansion and navigation affordances remain at the edge where useful. The homepage menu now sits only over the hero rather than overlapping content as visitors scroll. Fixed the missing space in “Hablemos con claridad.” Extended the internal viewport QA to test computed text alignment and geometric centering of critical CTA buttons and illustrated credential/diagram icons, in addition to overflow and menu checks.
