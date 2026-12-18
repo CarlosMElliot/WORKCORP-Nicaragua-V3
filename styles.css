@@ -664,3 +664,11 @@ body:has(#contact-form) .page-hero h1{font-size:clamp(2.65rem,4.4vw,4rem);line-h
  .mobile-social a{font-size:.73rem;min-height:44px}
  .footer-bottom{line-height:1.4}
 }
+
+/* V5.5.1 — scope responsive button label styles to the closing CTA */
+.cta .button .mobile-wording{display:none}
+.cta .button .desktop-wording{display:inline;flex:0 1 auto;min-width:0}
+@media(max-width:650px){
+ .cta .button .desktop-wording{display:none}
+ .cta .button .mobile-wording{display:inline;flex:0 1 auto;min-width:0;white-space:normal}
+}
