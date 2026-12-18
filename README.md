@@ -89,3 +89,6 @@ V6.10 archived in `v6.10-archive`. Replaced the homepage integrated-engineering 
 
 ### V6.12 — ambient orbital motion and hero proof
 V6.11 archived as `v6.11-archive`. Six engineering symbols now float continuously and their rings orbit independently while in view; they pause offscreen, in a background tab, on the user's pause control, or when reduced motion is requested. No fabricated performance data. Hero retains its brand artwork and headline, adds the published 15+ years of experience in Nicaragua and clarifies design, installation and support. All other content remains unchanged.
+
+### V6.13 — About page editorial refresh
+V6.12 archived in `v6.12-archive`. About page only: customer-oriented UX copy, published experience figures and explicitly attributed Hospital Militar portfolio example, mission/vision and values in a light editorial section, three practical client-focused objectives, corporate PDF cover and download, ten shorter FAQ entries ordered by purchase intent. The old 100% quality metric was replaced with a qualitative commitment to quality rather than a performance guarantee. Existing paths, anchor IDs, PDF, credentials, social links, and contact funnel retained. The hospital photograph is reused intentionally as documented proof, not decoration; no new client or employee imagery invented.

@@ -1,0 +1,97 @@
+/* V6.13: editorial About page; intentionally isolated from the rest of the site. */
+.about-editorial{--about-ink:#17252e;--about-paper:#f3f1eb;--about-blue:#0c60bc;--about-line:#34424c}
+.about-editorial section[id]{scroll-margin-top:110px}
+.about-editorial h2{font-size:var(--type-section);line-height:1.12;margin:0;letter-spacing:var(--type-heading-tracking)}
+.about-editorial h3{font-size:var(--type-subtitle);line-height:1.25;margin:0 0 9px}
+.about-editorial p:not(.eyebrow){font-size:var(--type-body);line-height:var(--type-body-leading);color:var(--muted);margin:0}
+.about-intro{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5.5vw,92px);align-items:center;padding:clamp(48px,6vw,92px) 0}
+.about-intro h1{font-size:var(--type-display);line-height:1.07;letter-spacing:-.035em;margin:12px 0 22px;max-width:14ch}
+.about-intro h1 em{font-style:normal;color:#78b9ff}
+.about-intro .about-lead{font-size:var(--type-lead);max-width:49ch;margin-bottom:25px}
+.about-intro .button{white-space:normal;gap:18px}
+.about-project{margin:0;min-width:0}
+.about-project-image{display:block;overflow:hidden;clip-path:polygon(0 0,100% 0,100% calc(100% - 36px),calc(100% - 36px) 100%,0 100%);background:#0d1b28}
+.about-project-image img{display:block;width:100%;height:auto;aspect-ratio:1.42;object-fit:cover;transition:transform .6s ease}
+.about-project-image:hover img{transform:scale(1.035)}
+.about-project figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0 0}
+.about-project figcaption strong{display:block;font-size:var(--type-action);color:#f3f7fa}
+.about-project figcaption p{font-size:var(--type-caption)!important;line-height:1.45!important;margin-top:5px!important}
+.about-project figcaption a{flex:none;gap:8px;color:#9ac8ff}
+.about-trust{background:#1a2a35;padding:32px 0 22px;border-top:1px solid #405361}
+.about-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.about-numbers>div{padding:0 28px;border-left:1px solid #425766;display:flex;flex-direction:column;gap:7px}
+.about-numbers>div:first-child{border:0;padding-left:0}
+.about-numbers strong{color:white;font-family:var(--heading);font-weight:700;font-variant-numeric:tabular-nums;font-size:clamp(2.6rem,5vw,4.75rem);line-height:1;letter-spacing:-.055em;white-space:nowrap}
+.about-numbers sup{font-size:.5em;color:#82beff;vertical-align:top;position:relative;top:.13em;margin-left:3px}
+.about-numbers span{color:#c9d8e3;font-size:var(--type-action)}
+.about-trust-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:24px;padding-top:13px;border-top:1px solid #405361}
+.about-trust-foot>span{font-size:var(--type-caption);color:#b7c7d3}
+.about-trust-foot a{color:#a9cfff;gap:10px}
+.about-philosophy{background:var(--about-paper);color:var(--about-ink);padding:clamp(46px,6vw,88px) 0}
+.about-philosophy .eyebrow{color:#365e7d}
+.about-philosophy p:not(.eyebrow){color:#465663}
+.about-philosophy-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,7vw,110px)}
+.about-philosophy-top h2{font-size:var(--type-page);max-width:15ch}
+.about-principles{display:grid;gap:22px}
+.about-principles article{border-top:1px solid #a7b4bc;padding-top:16px}
+.about-principles h3{color:var(--about-blue)}
+.about-values{margin-top:45px;padding-top:25px;border-top:1px solid #bbc5ca}
+.about-values h2{font-size:var(--type-title);margin-bottom:23px}
+.about-value-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.about-value-grid article{padding:15px 0 0;border-top:3px solid var(--about-blue)}
+.about-method{padding:clamp(48px,6vw,86px) 0}
+.about-method-heading{display:grid;grid-template-columns:1fr .7fr;gap:32px;align-items:end}
+.about-method-heading>p{max-width:43ch}
+.about-method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:32px 0 26px;border-top:1px solid var(--about-line);border-bottom:1px solid var(--about-line)}
+.about-method-grid article{padding:28px;border-left:1px solid var(--about-line)}
+.about-method-grid article:first-child{border-left:0;padding-left:0}
+.about-method-grid svg{width:34px;height:34px;color:#82beff;display:block;margin-bottom:18px}
+.about-method-grid h3{color:#f4f8fb}
+.about-method>.text-link{color:#9ac8ff}
+.about-resources{background:#0c2238;padding:clamp(38px,5vw,68px) 0;border-block:1px solid #354c61}
+.about-resources-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center;gap:clamp(30px,6vw,90px)}
+.about-cover{display:block;box-shadow:0 18px 36px #0004;max-width:550px}
+.about-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.about-resources h2{margin-bottom:14px}
+.about-resources .button{margin-top:24px;gap:15px}
+.about-file{display:block;margin-top:12px;color:#c4d2e0;font-size:var(--type-caption)}
+.about-faq{padding:clamp(44px,6vw,85px) 0;border-top:none}
+.about-faq .faq-intro{margin-top:16px!important}
+.about-faq .faq-panel p{margin:0 40px 20px 0!important}
+.about-faq .faq-panel summary{padding:16px 0;min-height:55px}
+.about-faq .faq-heading .text-link{color:#9ac8ff;gap:12px}
+.about-faq .faq-group h3{font-size:var(--type-label);margin:0}
+@media(max-width:900px){
+ .about-intro{gap:25px}.about-project figcaption{display:grid;gap:8px}.about-project figcaption a{justify-self:start}
+ .about-philosophy-top{gap:30px}.about-method-grid article{padding:22px 16px}
+}
+@media(max-width:650px){
+ .about-editorial section[id]{scroll-margin-top:84px}
+ .about-intro,.about-philosophy-top,.about-method-heading,.about-resources-inner{grid-template-columns:1fr;text-align:center;justify-items:center}
+ .about-intro{gap:30px;padding:36px 0 31px}.about-intro h1{margin:9px auto 16px;max-width:16ch}
+ .about-editorial .eyebrow{justify-content:center;text-align:center}
+ .about-intro .about-lead{margin:0 auto 20px;max-width:36ch}.about-intro .button{margin:auto;justify-content:center;min-height:48px}
+ .about-project{width:100%}.about-project-image img{aspect-ratio:1.65}.about-project figcaption{justify-items:center;text-align:center;padding:11px 0 0}
+ .about-project figcaption a{justify-self:center}.about-project figcaption p{max-width:35ch;margin-inline:auto!important}
+ .about-trust{padding:24px 0 15px}.about-numbers>div{padding:0 6px;align-items:center;text-align:center}.about-numbers>div:first-child{padding:0 6px}
+ .about-numbers strong{font-size:clamp(1.65rem,7.5vw,2.45rem);letter-spacing:-.045em}.about-numbers span{font-size:.75rem;line-height:1.35}
+ .about-trust-foot{flex-direction:column;gap:2px;margin-top:16px;padding-top:10px;text-align:center}.about-trust-foot a{padding:8px 0}
+ .about-philosophy,.about-method,.about-resources,.about-faq{padding:38px 0}
+ .about-philosophy-top h2{margin:auto}.about-principles{gap:20px;width:100%}
+ .about-principles article{padding-top:14px}.about-principles article p{max-width:38ch;margin:auto!important}
+ .about-values{margin-top:29px;padding-top:20px;text-align:center}.about-values h2{margin-bottom:18px}
+ .about-value-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.about-value-grid article{padding:12px 4px 0}
+ .about-value-grid article h3{font-size:1rem;overflow-wrap:anywhere}.about-value-grid article p{font-size:.875rem}
+ .about-method{text-align:center}.about-method-heading{gap:12px}.about-method-heading>p{margin:auto!important;max-width:36ch}
+ .about-method-grid{grid-template-columns:1fr;margin:23px 0 18px}.about-method-grid article,.about-method-grid article:first-child{padding:18px 0;border-left:0;border-bottom:1px solid var(--about-line)}
+ .about-method-grid article:last-child{border-bottom:0}.about-method-grid svg{margin:0 auto 9px}
+ .about-method-grid article p{max-width:34ch;margin:auto!important}
+ .about-resources-inner{gap:22px}.about-cover{max-width:290px;width:100%}
+ .about-resources-inner>div{width:100%}.about-resources-inner p{max-width:35ch;margin:auto!important}
+ .about-resources .button{margin-top:18px;min-height:48px;justify-content:center;width:auto;max-width:100%}
+ .about-faq{gap:24px}.about-faq .faq-heading{width:100%;text-align:center}
+ .about-faq .faq-panel{width:100%;text-align:left}.about-faq .faq-panel summary{text-align:center;gap:12px}
+ .about-faq .faq-panel p{text-align:center;margin:0 0 16px!important}
+ .about-faq .faq-group h3{text-align:center}.about-faq .faq-group+.faq-group{margin-top:25px}
+}
+@media(prefers-reduced-motion:reduce){.about-project-image img{transition:none}.about-project-image:hover img{transform:none}}
