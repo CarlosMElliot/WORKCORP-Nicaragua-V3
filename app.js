@@ -76,3 +76,10 @@ for(const studio of document.querySelectorAll('[data-engineering]')){
   });
  });
 }
+
+// Play a single decorative wave when the engineering icons enter view.
+const orbitGrid=document.querySelector('.orbit-grid');
+if(orbitGrid&&!reduced.matches&&'IntersectionObserver' in window){
+ const orbitObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add('orbit-visible');orbitObserver.unobserve(entry.target)}}},{threshold:.18});
+ orbitObserver.observe(orbitGrid);
+}

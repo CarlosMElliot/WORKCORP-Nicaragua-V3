@@ -83,3 +83,6 @@ V6.8 preserved in `v6.8-archive`. Homepage uses the existing data-center and cab
 
 ### V6.10 — early credibility
 V6.9.1 archived as `v6.9.1-archive`. Moved the existing brand and credential ecosystem directly below the homepage hero, ahead of published metrics and documented work. All logos, motion controls, accessibility and credential links are unchanged. The user selected a brand-first direction: a prominent original WORKCORP logo, original abstract engineering artwork inspired by machined blue and silver metal, concise positioning and a single desktop CTA. The artwork is a generated brand illustration, not a real installation. Mobile keeps the centered composition and hamburger-only navigation.
+
+### V6.11 — integrated engineering animated icons
+V6.10 archived in `v6.10-archive`. Replaced the homepage integrated-engineering photograph and service rows with six large orbital service icons and short clickable labels. Decorative rings and icon motion run once on entry, under five seconds including staggering, respect reduced motion and do not represent statistics or service reliability. Six columns on large desktop, three on tablet, two on phones. Service navigation and portfolio CTA remain functional; no other visible section is modified.
