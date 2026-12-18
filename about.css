@@ -95,3 +95,6 @@
  .about-faq .faq-group h3{text-align:center}.about-faq .faq-group+.faq-group{margin-top:25px}
 }
 @media(prefers-reduced-motion:reduce){.about-project-image img{transition:none}.about-project-image:hover img{transform:none}}
+/* Keep the lead and primary action visually distinct at every viewport. */
+.about-editorial .about-intro p.about-lead{margin-bottom:24px}
+@media(max-width:650px){.about-editorial .about-intro p.about-lead{margin:0 auto 20px}}
