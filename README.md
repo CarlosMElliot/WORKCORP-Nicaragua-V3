@@ -92,3 +92,6 @@ V6.11 archived as `v6.11-archive`. Six engineering symbols now float continuousl
 
 ### V6.13 — About page editorial refresh
 V6.12 archived in `v6.12-archive`. About page only: customer-oriented UX copy, published experience figures and explicitly attributed Hospital Militar portfolio example, mission/vision and values in a light editorial section, three practical client-focused objectives, corporate PDF cover and download, ten shorter FAQ entries ordered by purchase intent. The old 100% quality metric was replaced with a qualitative commitment to quality rather than a performance guarantee. Existing paths, anchor IDs, PDF, credentials, social links, and contact funnel retained. The hospital photograph is reused intentionally as documented proof, not decoration; no new client or employee imagery invented.
+
+### V6.13.2 — About page typography and spacing
+V6.13.1 archived in `v6.13.1-archive`. Introduced an About-specific type scale using existing brand fonts: prominent mission/vision names, larger values and method headings, consistent 17–18px desktop body text and 17px mobile body text (compact captions retained). Expanded gaps, section padding and CTA spacing; values use two columns on tablets and phones. No changes to content, navigation or the homepage.

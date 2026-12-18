@@ -98,3 +98,96 @@
 /* Keep the lead and primary action visually distinct at every viewport. */
 .about-editorial .about-intro p.about-lead{margin-bottom:24px}
 @media(max-width:650px){.about-editorial .about-intro p.about-lead{margin:0 auto 20px}}
+
+/* V6.13.2 — consistent editorial hierarchy and vertical rhythm.
+   Match the existing typeface, but give important secondary headings real weight. */
+.about-editorial{
+ --about-copy:clamp(1.0625rem,1.15vw,1.125rem);
+ --about-title:clamp(1.375rem,1.65vw,1.625rem);
+ --about-principle-title:clamp(1.75rem,2.25vw,2.125rem);
+ --about-copy-leading:1.65;
+ --about-section-space:clamp(56px,6.6vw,100px);
+}
+.about-editorial p:not(.eyebrow){font-size:var(--about-copy);line-height:var(--about-copy-leading)}
+.about-editorial h3{font-size:var(--about-title);line-height:1.22;margin:0 0 14px}
+.about-intro h1{margin:16px 0 28px}
+.about-editorial .about-intro p.about-lead{font-size:clamp(1.125rem,1.35vw,1.25rem);line-height:1.65;margin:0 0 32px}
+.about-intro .button{min-height:54px}
+.about-project figcaption{padding-top:22px;gap:20px}
+.about-project figcaption strong{font-size:1.0625rem}
+.about-project figcaption p{font-size:.9375rem!important;line-height:1.55!important;margin-top:8px!important}
+.about-trust{padding:40px 0 27px}
+.about-numbers>div{gap:12px}
+.about-numbers span{font-size:1rem}
+.about-trust-foot{margin-top:30px;padding-top:17px}
+.about-philosophy,.about-method,.about-faq{padding:var(--about-section-space) 0}
+.about-philosophy-top{align-items:start}
+.about-philosophy-top h2{line-height:1.12}
+.about-principles{gap:34px}
+.about-principles article{padding:24px 0 7px}
+.about-principles h3{font-size:var(--about-principle-title);margin-bottom:12px;line-height:1.15}
+.about-principles article p{max-width:60ch}
+.about-values{margin-top:60px;padding-top:34px}
+.about-values h2{font-size:clamp(1.75rem,2.25vw,2rem);margin-bottom:28px}
+.about-value-grid{gap:clamp(22px,2.5vw,40px)}
+.about-value-grid article{padding:22px 0 6px}
+.about-value-grid article h3{overflow-wrap:normal}
+.about-value-grid article p{font-size:var(--about-copy)}
+.about-method-grid{margin:40px 0 32px}
+.about-method-grid article{padding-top:32px;padding-bottom:32px}
+.about-method-grid svg{margin-bottom:22px}
+.about-resources{padding:clamp(48px,5.5vw,80px) 0}
+.about-resources h2{margin-bottom:20px}
+.about-resources .button{margin-top:30px}
+.about-file{margin-top:14px;font-size:.875rem}
+.about-faq .faq-intro{margin-top:20px!important}
+.about-faq .faq-heading .text-link{margin-top:18px}
+.about-faq .faq-panel summary{font-size:var(--about-copy);line-height:1.45;padding:20px 0}
+.about-faq .faq-panel p{font-size:var(--about-copy);line-height:var(--about-copy-leading);margin:0 40px 24px 0!important}
+.about-faq .faq-group+.faq-group{margin-top:40px}
+.about-faq .faq-group h3{font-size:.875rem;margin:0}
+@media(min-width:651px) and (max-width:900px){
+ .about-value-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about-principles article{padding-top:20px}
+ .about-method-grid article{padding-inline:16px}
+}
+@media(max-width:650px){
+ .about-editorial{--about-copy:1.0625rem;--about-copy-leading:1.6;--about-title:1.25rem;--about-principle-title:1.625rem;--about-section-space:48px}
+ .about-intro{padding:40px 0 36px;gap:32px}
+ .about-intro h1{margin:12px auto 22px}
+ .about-editorial .about-intro p.about-lead{font-size:var(--about-copy);line-height:var(--about-copy-leading);margin:0 auto 26px}
+ .about-intro .button{min-height:50px}
+ .about-project figcaption{padding-top:16px;gap:10px}
+ .about-project figcaption strong{font-size:1rem}
+ .about-project figcaption p{font-size:.875rem!important}
+ .about-trust{padding:28px 0 20px}
+ .about-numbers>div{gap:8px}
+ .about-numbers span{font-size:.8125rem}
+ .about-trust-foot{margin-top:23px;padding-top:14px}
+ .about-philosophy-top{gap:30px}
+ .about-principles{gap:25px}
+ .about-principles article{padding:20px 0 3px}
+ .about-principles h3{margin-bottom:12px}
+ .about-values{margin-top:36px;padding-top:26px}
+ .about-values h2{font-size:1.625rem;margin-bottom:22px}
+ .about-value-grid{gap:22px 16px}
+ .about-value-grid article{padding:17px 0 5px}
+ .about-value-grid article h3{font-size:clamp(1.0625rem,4.8vw,1.25rem);letter-spacing:-.035em;overflow-wrap:normal}
+ .about-value-grid article p{font-size:1rem}
+ .about-method-heading{gap:18px}
+ .about-method-grid{margin:28px 0 22px}
+ .about-method-grid article,.about-method-grid article:first-child{padding:24px 0}
+ .about-method-grid svg{margin:0 auto 14px}
+ .about-resources-inner{gap:28px}
+ .about-resources h2{margin-bottom:18px}
+ .about-resources .button{margin-top:24px}
+ .about-faq{gap:32px}
+ .about-faq .faq-heading .text-link{margin-top:15px}
+ .about-faq .faq-panel summary{font-size:1rem;padding:20px 0}
+ .about-faq .faq-panel p{font-size:var(--about-copy);margin:0 0 20px!important}
+ .about-faq .faq-group+.faq-group{margin-top:32px}
+}
+@media(max-width:350px){
+ .about-value-grid article h3{font-size:1rem;letter-spacing:-.045em}
+ .about-value-grid{gap:20px 12px}
+}
