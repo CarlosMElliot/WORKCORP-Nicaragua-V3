@@ -24,6 +24,8 @@ const form=document.querySelector('#contact-form');
 if(form){
  const value=new URLSearchParams(location.search).get('servicio');
  if(value&&[...form.elements.servicio.options].some(o=>o.value===value))form.elements.servicio.value=value;
+ const sector=new URLSearchParams(location.search).get('sector');
+ if(sector&&[...form.elements.sector.options].some(o=>o.value===sector))form.elements.sector.value=sector;
  const status=document.querySelector('#form-status'),submit=form.querySelector('button[type="submit"]'),intro=form.querySelector('.form-intro');
  let enabled=false,ready=false;
  submit.disabled=true;
@@ -33,11 +35,11 @@ if(form){
  });
  form.addEventListener('submit',async e=>{
   e.preventDefault();if(!ready||!form.reportValidity())return;
-  const data=new FormData(form),payload=Object.fromEntries(data.entries()),service=form.elements.servicio.selectedOptions[0]?.textContent||'Consulta general';
+  const data=new FormData(form),payload=Object.fromEntries(data.entries()),service=form.elements.servicio.value?form.elements.servicio.selectedOptions[0].textContent:'Consulta general',sectorName=form.elements.sector.value?form.elements.sector.selectedOptions[0].textContent:'No indicado';
   if(payload.website)return;
   leadEvent('diagnostic_form_attempt',{service:payload.servicio||'general'});
   if(!enabled){
-   const subject='Solicitud de diagnóstico WORKCORP — '+service,body='Nombre y empresa: '+data.get('nombre')+'\nCorreo: '+data.get('email')+'\nTeléfono: '+(data.get('telefono')||'No indicado')+'\nSolución: '+service+'\n\nProyecto:\n'+data.get('mensaje');
+   const subject='Solicitud de diagnóstico WORKCORP — '+service,body='Nombre y empresa: '+data.get('nombre')+'\nCorreo: '+data.get('email')+'\nTeléfono: '+(data.get('telefono')||'No indicado')+'\nSector: '+sectorName+'\nSolución: '+service+'\n\nProyecto:\n'+data.get('mensaje');
    status.textContent='Se abrirá tu aplicación de correo. Revisa y envía tu solicitud; todavía no hemos recibido tus datos.';
    leadEvent('diagnostic_email_draft',{service:payload.servicio||'general'});
    location.href='mailto:ventas@workcorpnicaragua.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return;
