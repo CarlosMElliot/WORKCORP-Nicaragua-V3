@@ -11,3 +11,5 @@ Five pages: Inicio, Nosotros, Soluciones, Blog, Contacto. Blog links open the ex
 - The contact form prepares a mailto draft after validation. Nothing is submitted automatically, and no backend, tracking or personal-data storage is present. Verify business address, credentials, image rights, privacy needs and form endpoint before replacing the production site.
 - Preview noindex is intentional. Remove only after approval; then add production canonical URLs, sitemap and final hosting security configuration.
 - Respect reduced-motion preference, keyboard focus, lazy-loaded service images, static content without JS.
+
+V4.1 restores the ten original FAQ topics and the About page's published 879+ connections figure, alongside the original 2,569+ customer figure. The “100% calidad” phrase is presented as a commitment, not an independently measured statistic. The four flagship services are linked directly from the homepage; the original official corporate PDF is linked from About, verified accessible at the time of the update.
