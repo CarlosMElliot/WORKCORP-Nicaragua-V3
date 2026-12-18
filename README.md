@@ -19,3 +19,5 @@ V4.2: the FAQ uses a two-column editorial layout with ten keyboard-accessible na
 V4.3 replaces the eight textual brand labels with the exact brand image assets published on the original WORKCORP homepage. The user confirmed the partner relationships; FM-200 is presented as a technology, rather than a company. Logos are hosted locally, with color on hover and an accessible pause control; mobile and reduced-motion visitors get a manual horizontal scroll gallery.
 
 V4.4: the journal adds three distinct generated conceptual photographs (not verified client projects), original workflow diagrams, topical icons, editorial cards and practical planning checklists. Diagrams are conceptual; they do not represent actual system configurations or verified performance data.
+
+V4.5: replaced the external presentation link with the exact user-supplied 26-page premium presentation, hosted locally and available for download. The previous presentation is no longer linked.
