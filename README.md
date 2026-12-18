@@ -95,3 +95,6 @@ V6.12 archived in `v6.12-archive`. About page only: customer-oriented UX copy, p
 
 ### V6.13.2 — About page typography and spacing
 V6.13.1 archived in `v6.13.1-archive`. Introduced an About-specific type scale using existing brand fonts: prominent mission/vision names, larger values and method headings, consistent 17–18px desktop body text and 17px mobile body text (compact captions retained). Expanded gaps, section padding and CTA spacing; values use two columns on tablets and phones. No changes to content, navigation or the homepage.
+
+### V6.14 — image-led services and documented projects
+V6.13.2 archived in `v6.13.2-archive`. Removed the two homepage motion controls by showing all eight brand logos in a static grid and limiting orbit motion to a single 4.8-second maximum entrance, honoring reduced motion. Services now use six image-led links with concise topics and all existing specialty landing pages; credential descriptions, issuer marks and portfolio evidence retained. Projects use editorial rows with source photos, precise documented scope, associated solution, direct enquiry and PDF evidence; preserve existing links and project IDs. The service and project images use existing site assets, not new claimed installations. All changes scoped to the two overview pages and homepage motion controls.

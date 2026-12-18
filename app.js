@@ -77,23 +77,14 @@ for(const studio of document.querySelectorAll('[data-engineering]')){
  });
 }
 
-// Ambient icon motion is user-pausable, visible-only and reduced-motion aware.
-const orbitGrid=document.querySelector('.orbit-grid'),orbitPause=document.querySelector('.orbit-pause');
-if(orbitGrid&&orbitPause&&'IntersectionObserver' in window){
- let inView=false,paused=false;
- const syncOrbit=()=>{
-  const active=!reduced.matches&&!paused&&inView&&!document.hidden;
-  orbitGrid.classList.toggle('orbit-visible',active);
-  orbitGrid.classList.toggle('orbit-ready',!reduced.matches);
-  orbitPause.hidden=reduced.matches;
-  orbitPause.setAttribute('aria-pressed',String(paused));
-  orbitPause.setAttribute('aria-label',paused?'Reanudar animación':'Pausar animación');
-  orbitPause.title=paused?'Reanudar animación':'Pausar animación';
- };
- const orbitObserver=new IntersectionObserver(entries=>{for(const e of entries){inView=e.isIntersecting;syncOrbit()}},{threshold:.12});
- orbitObserver.observe(orbitGrid);
- orbitPause.addEventListener('click',()=>{paused=!paused;syncOrbit()});
- reduced.addEventListener('change',syncOrbit);
- document.addEventListener('visibilitychange',syncOrbit);
- syncOrbit();
+// One brief entry animation; no enduring autoplay or visible control.
+const orbitGrid=document.querySelector('.orbit-grid');
+if(orbitGrid&&!reduced.matches&&'IntersectionObserver' in window){
+ const observer=new IntersectionObserver(entries=>{
+  if(entries.some(e=>e.isIntersecting)&&!reduced.matches){
+   orbitGrid.classList.add('orbit-visible');
+   observer.disconnect();
+  }
+ },{threshold:.12});
+ observer.observe(orbitGrid);
 }
