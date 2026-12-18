@@ -574,3 +574,93 @@ body:has(#contact-form) .page-hero h1{font-size:clamp(2.65rem,4.4vw,4rem);line-h
  .footer-bottom{margin-top:10px;padding-top:12px;font-size:.7rem}
 }
 @media(prefers-reduced-motion:reduce){.integrated-visual img,.system-tile{transition:none!important;transform:none!important}}
+
+/* V5.5 — iPhone feedback: remove competing labels and boxed-dashboard styling */
+.mobile-wording,.mobile-sectors,.mobile-benefit-line{display:none}
+@media(max-width:650px){
+ .mobile-wording{display:inline}
+ .desktop-wording{display:none}
+ .header .nav-shell{min-height:64px;align-items:center;gap:12px}
+ .header .logo img{height:47px;width:auto}
+ .header .nav-cta{align-self:center;background:transparent;border:1px solid #38516b;color:#f2f7fd;padding:8px 10px;min-height:44px;font-size:.75rem}
+ .header .nav-cta:hover,.header .nav-cta:focus-visible{background:#123151;border-color:#358fff}
+ .header .menu{align-self:center}
+ body:has(.hero) .section-heading>div>.eyebrow,body:has(.hero) .technology .eyebrow,body:has(.hero) .cta .eyebrow{display:none}
+ body:has(.hero) .section-heading>div{display:block;text-align:center}
+ body:has(.hero) .section-heading h2,body:has(.hero) .technology h2{font-size:clamp(1.65rem,7vw,2rem);line-height:1.12;text-align:center;margin:0 auto}
+ body:has(.hero) .section-heading{margin-bottom:19px}
+ body:has(.hero) .hero{min-height:clamp(500px,calc(73svh - 64px),650px)}
+ body:has(.hero) .hero-content{padding:30px 0}
+ body:has(.hero) .hero h1{font-size:clamp(2.1rem,10.8vw,3.3rem)}
+ body:has(.hero) .hero .eyebrow{font-size:.63rem;letter-spacing:.055em}
+ body:has(.hero) .proof-head .eyebrow{display:none}
+ body:has(.hero) .proof-head>span{max-width:none;width:100%;text-align:center;font-size:.72rem}
+ body:has(.hero) .metric-grid{gap:6px 0}
+ body:has(.hero) .proof{padding:16px 0}
+ /* Not a dashboard: directly navigable text rows with small icons. */
+ .engineering-section{padding:34px 0 25px}
+ .integrated-overview{gap:12px}
+ .integrated-visual{height:clamp(115px,34vw,150px);border:0;border-radius:2px}
+ .system-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+ .system-tile{min-height:56px;flex-direction:row;justify-content:flex-start;align-items:center;text-align:left;gap:8px;padding:11px 1px;border:0;border-bottom:1px solid #263847;background:transparent}
+ .system-tile:hover,.system-tile:focus-visible{background:#102236;border-color:#589ff6}
+ .tile-icon{flex:0 0 24px}.tile-icon svg{height:21px;width:21px}
+ .tile-label{flex:1;min-width:0}
+ .tile-label strong{font-size:.91rem;font-weight:650}
+ .tile-arrow{position:static;flex:none}.tile-arrow svg{width:12px;height:12px}
+ .integrated-footer{margin-top:13px}
+ .integrated-footer .button{width:auto;border:0;background:transparent;min-height:44px;padding:9px 14px;color:#9ecfff;text-decoration:underline;text-underline-offset:4px}
+ /* Three clean, whole-row links instead of nested promotional boxes. */
+ .industry-section{padding:31px 0 30px;border-top:1px solid #24303d}
+ .industry-section .industry-grid{display:none}
+ .mobile-sectors{display:grid;gap:0}
+ .sector-row{display:grid;grid-template-columns:65px minmax(0,1fr) 17px;align-items:center;gap:13px;padding:10px 0;text-decoration:none;border-bottom:1px solid #253440;color:#fff;min-height:81px}
+ .sector-row:first-child{padding-top:0}
+ .sector-row img{width:65px;height:63px;object-fit:cover;display:block;border-radius:2px}
+ .sector-row>span{display:grid;gap:5px;min-width:0;text-align:left}
+ .sector-row strong{font-size:1rem;line-height:1.15}
+ .sector-row small{font-size:.78rem;line-height:1.3;color:#adc0d4}
+ .sector-row>svg{color:#80bcff;width:17px;height:17px}
+ /* One featured project, with a clear route to all the documented cases. */
+ body:has(.hero) .project-band .project-proof{padding:29px 0}
+ body:has(.hero) .project-proof .case-card:first-child{border:0;background:transparent}
+ body:has(.hero) .project-proof .case-card:first-child .case-media{aspect-ratio:2.25;border-radius:2px}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy{padding:12px 0 5px;gap:4px}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy .eyebrow{display:none}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy h3{font-size:1.1rem}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy>p{font-size:.85rem}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy>.text-link{min-height:44px}
+ body:has(.hero) .project-proof .case-card:not(:first-child){display:none}
+ body:has(.hero) .project-proof>.button{display:flex;width:max-content;max-width:100%;margin:10px auto 0;justify-content:center;border-color:#9aafc4}
+ .quick-services{padding:0}
+ .quick-services .mobile-specialties{display:none}
+ /* Reduce promotional repetition - full six benefits retained on desktop. */
+ body:has(.hero) .performance{padding:29px 0}
+ body:has(.hero) .performance .benefits{display:none}
+ body:has(.hero) .performance-content h2{font-size:1.55rem;line-height:1.16;margin:0 auto}
+ .mobile-benefit-line{display:block;text-align:center;font-size:.84rem;line-height:1.45;margin:11px 0 0;color:#d5e8fd}
+ body:has(.hero) .technology{padding:30px 0 26px}
+ body:has(.hero) .cert-strip>a{min-height:44px}
+ body:has(.hero) .blog-section{padding:27px 0 25px}
+ body:has(.hero) .blog-section .section-heading{margin-bottom:8px;gap:5px}
+ body:has(.hero) .blog-section .section-heading>.text-link{font-size:.83rem;min-height:36px;display:inline-flex;align-items:center}
+ body:has(.hero) .blog-section .article-row{padding:13px 0;min-height:60px}
+ body:has(.hero) .blog-section .article-row p{display:none}
+ body:has(.hero) .blog-section .article-row h3{font-size:.97rem;line-height:1.3}
+ /* Quiet conversion ending: one message, one primary action. */
+ .cta-content{padding:30px 0!important}
+ .cta .eyebrow{display:none}
+ .cta .cta-lower{gap:12px}
+ .cta h2{font-size:clamp(1.65rem,7vw,2.05rem)!important;line-height:1.15;margin-bottom:10px}
+ .cta .cta-lower p{font-size:.91rem;line-height:1.5}
+ .cta .button{min-height:48px;font-size:.9rem;padding:11px 16px}
+ .mobile-foot{gap:8px}
+ .mobile-foot>p{display:none}
+ .mobile-foot .logo img{max-height:46px;width:auto}
+ .mobile-whatsapp{display:flex;justify-content:center;align-items:center;color:#9ed1ff!important;font-size:.88rem;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+ .mobile-foot details{border-top:1px solid #263440}
+ .mobile-foot summary{font-size:.82rem;min-height:44px}
+ .mobile-social{padding:0;gap:7px 14px}
+ .mobile-social a{font-size:.73rem;min-height:44px}
+ .footer-bottom{line-height:1.4}
+}
