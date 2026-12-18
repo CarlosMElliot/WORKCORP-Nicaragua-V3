@@ -9,9 +9,48 @@ if('IntersectionObserver'in window&&!reduced.matches){const ob=new IntersectionO
 const progress=document.querySelector('.reading-progress'),media=[...document.querySelectorAll('.parallax-image')];let scheduled=false;
 function render(){scheduled=false;const max=document.documentElement.scrollHeight-innerHeight;progress?.style.setProperty('transform','scaleX('+Math.max(0,Math.min(1,max>0?scrollY/max:0))+')');if(reduced.matches)return;for(const img of media){const rect=img.parentElement.getBoundingClientRect();if(rect.bottom>0&&rect.top<innerHeight){const shift=(rect.top+rect.height/2-innerHeight/2)*-.025;img.style.setProperty('--parallax',Math.max(-15,Math.min(15,shift))+'px')}}}
 function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(render)}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});reduced.addEventListener('change',()=>{if(reduced.matches){media.forEach(el=>el.style.removeProperty('--parallax'));revealEls.forEach(el=>el.classList.add('visible'));document.querySelectorAll('.count').forEach(el=>el.textContent=countFmt.format(Number(el.dataset.count)))}schedule()});schedule();
+// Conversion events contain only event names, page and service category; no contact data.
+window.dataLayer=window.dataLayer||[];
+function leadEvent(event,fields={}){window.dataLayer.push({event,page:location.pathname,...fields});}
+document.addEventListener('click',e=>{
+ const a=e.target.closest?.('a');if(!a)return;const href=a.getAttribute('href')||'';
+ if(href.includes('wa.me/'))leadEvent('whatsapp_click');
+ else if(href.startsWith('tel:'))leadEvent('phone_click');
+ else if(href.startsWith('mailto:'))leadEvent('email_click');
+ else if(href.startsWith('contacto.html'))leadEvent('diagnostic_cta_click');
+ else if(href.includes('.pdf'))leadEvent('portfolio_open');
+});
 const form=document.querySelector('#contact-form');
-if(form){const value=new URLSearchParams(location.search).get('servicio');if(value&&[...form.elements.servicio.options].some(o=>o.value===value))form.elements.servicio.value=value;form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const data=new FormData(form),service=form.elements.servicio.selectedOptions[0]?.textContent||'Consulta general';const subject='Consulta WORKCORP — '+service;const body='Nombre y empresa: '+data.get('nombre')+'\nCorreo: '+data.get('email')+'\nSolución: '+service+'\n\nProyecto:\n'+data.get('mensaje');document.getElementById('form-status').textContent='Se abrirá tu aplicación de correo para que revises y envíes la solicitud. No se han enviado datos automáticamente.';location.href='mailto:ventas@workcorpnicaragua.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)})}
-
+if(form){
+ const value=new URLSearchParams(location.search).get('servicio');
+ if(value&&[...form.elements.servicio.options].some(o=>o.value===value))form.elements.servicio.value=value;
+ const status=document.querySelector('#form-status'),submit=form.querySelector('button[type="submit"]'),intro=form.querySelector('.form-intro');
+ let enabled=false,ready=false;
+ submit.disabled=true;
+ fetch('/api/lead',{headers:{Accept:'application/json'},cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{enabled=data?.enabled===true}).catch(()=>{}).finally(()=>{
+  ready=true;submit.disabled=false;
+  if(!enabled){intro.textContent='En esta vista previa, prepara tu solicitud por correo o escríbenos por WhatsApp.';submit.firstChild.textContent='Preparar solicitud por correo ';}
+ });
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(!ready||!form.reportValidity())return;
+  const data=new FormData(form),payload=Object.fromEntries(data.entries()),service=form.elements.servicio.selectedOptions[0]?.textContent||'Consulta general';
+  if(payload.website)return;
+  leadEvent('diagnostic_form_attempt',{service:payload.servicio||'general'});
+  if(!enabled){
+   const subject='Solicitud de diagnóstico WORKCORP — '+service,body='Nombre y empresa: '+data.get('nombre')+'\nCorreo: '+data.get('email')+'\nTeléfono: '+(data.get('telefono')||'No indicado')+'\nSolución: '+service+'\n\nProyecto:\n'+data.get('mensaje');
+   status.textContent='Se abrirá tu aplicación de correo. Revisa y envía tu solicitud; todavía no hemos recibido tus datos.';
+   leadEvent('diagnostic_email_draft',{service:payload.servicio||'general'});
+   location.href='mailto:ventas@workcorpnicaragua.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);return;
+  }
+  submit.disabled=true;status.textContent='Enviando solicitud…';
+  try{
+   const response=await fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+   const result=await response.json();if(!response.ok||result.ok!==true)throw new Error(result.error||'No se pudo enviar la solicitud.');
+   leadEvent('diagnostic_form_success',{service:payload.servicio||'general'});form.reset();status.textContent='Recibimos tu solicitud. Nuestro equipo se pondrá en contacto contigo.';
+  }catch(error){status.textContent=error.message||'No se pudo enviar la solicitud. Contáctanos por WhatsApp.';leadEvent('diagnostic_form_error');}
+  finally{submit.disabled=false}
+ });
+}
 // Expand anchored technical specifications for direct navigation from the portfolio.
 function openServiceHash(){const id=location.hash.slice(1);if(!id)return;const target=document.getElementById(id);if(target?.matches('details.service-spec'))target.open=true}
 openServiceHash();addEventListener('hashchange',openServiceHash);
