@@ -54,3 +54,23 @@ if(form){
 // Expand anchored technical specifications for direct navigation from the portfolio.
 function openServiceHash(){const id=location.hash.slice(1);if(!id)return;const target=document.getElementById(id);if(target?.matches('details.service-spec'))target.open=true}
 openServiceHash();addEventListener('hashchange',openServiceHash);
+
+// Conceptual infrastructure explorer. No simulated telemetry or invented metrics.
+for(const studio of document.querySelectorAll('[data-engineering]')){
+ const controls=[...studio.querySelectorAll('[data-system]')],layers=[...studio.querySelectorAll('[data-layer]')],panels=[...studio.querySelectorAll('.system-panel')];
+ function activate(key){
+  for(const button of controls)button.setAttribute('aria-pressed',String(button.dataset.system===key));
+  for(const layer of layers)layer.classList.toggle('active',layer.dataset.layer===key);
+  for(const panel of panels)panel.hidden=panel.id!=='system-panel-'+key;
+  leadEvent('system_explorer_select',{service:key});
+ }
+ controls.forEach((button,i)=>{
+  button.addEventListener('click',()=>activate(button.dataset.system));
+  button.addEventListener('keydown',e=>{
+   const offset={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1}[e.key];
+   if(offset===undefined&&e.key!=='Home'&&e.key!=='End')return;
+   e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?controls.length-1:(i+offset+controls.length)%controls.length;
+   controls[next].focus();activate(controls[next].dataset.system);
+  });
+ });
+}
