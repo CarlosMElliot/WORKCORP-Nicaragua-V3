@@ -53,3 +53,6 @@ V5.5.1 — Fixed a responsive closing-CTA label specificity issue and reverted s
 
 ### V6.0 — Signature visual language
 Previous version preserved in GitHub `v5.5.1-archive`. Graphite and mineral paper replace the continuous blue-black surfaces; electric blue is reserved for primary interaction. A diagonal image cut borrows the visual geometry of the WORKCORP wordmark. Editorial split hero, unboxed solution navigation, authentic corporate portfolio cases moved immediately after solutions, and consistent typographic emphasis without blue sentence fragments. Existing illustrative media retained (not represented as actual client installations); project photography comes from the supplied corporate portfolio. Full services, credentials, and contact paths unchanged.
+
+### V6.1 — Typography system
+V6.0 archived in `v6.0-archive`. Shared fluid type tokens unify IBM Plex Sans Bold headings and Inter body type across the 15 public pages. Primary mobile copy is 16 CSS px, with smaller captions and navigation by design. Headline tracking and leading are gentler, titles use balanced wrapping where supported, and technical descriptions remain fully available. No content or contact-flow changes.

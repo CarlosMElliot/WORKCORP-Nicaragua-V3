@@ -775,3 +775,90 @@ body:has(#contact-form) .page-hero h1{font-size:clamp(2.65rem,4.4vw,4rem);line-h
  body:has(.hero) .performance-content h2{text-align:left}
  .mobile-benefit-line{text-align:left}
 }
+
+/* V6.1 — shared typography system, IBM Plex Sans / Inter */
+:root{
+ --type-display:clamp(3rem,5.7vw,5rem);
+ --type-page:clamp(2.5rem,4.4vw,4rem);
+ --type-section:clamp(2rem,3.1vw,3rem);
+ --type-title:clamp(1.375rem,1.9vw,1.625rem);
+ --type-subtitle:1.125rem;
+ --type-body:1rem;
+ --type-lead:clamp(1rem,1.2vw,1.125rem);
+ --type-action:.9375rem;
+ --type-caption:.8125rem;
+ --type-label:.75rem;
+ --type-heading-tracking:-.035em;
+ --type-body-leading:1.6;
+}
+body{font-size:var(--type-body);line-height:var(--type-body-leading);font-weight:400}
+h1,h2,h3{font-family:var(--heading);font-weight:700;letter-spacing:var(--type-heading-tracking);text-wrap:balance}
+p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
+.hero h1{font-size:var(--type-display);line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+.page-hero h1,.portfolio-hero h1,.journal-hero h1,.service-landing-hero h1,body:has(#contact-form) .page-hero h1{font-size:var(--type-page);line-height:1.1;letter-spacing:var(--type-heading-tracking)}
+.section-heading h2,.intro h2,.technology h2,.about-section h2,.about-feature h2,.performance h2,.cta h2,.spec-intro h2,.service-related h2,.project-sector h2,.journal-body h2,.article-body h2,.faq-heading h2,.contact-grid h2{font-size:var(--type-section);line-height:1.14;letter-spacing:var(--type-heading-tracking)}
+.scene-copy h3,.scene-wide h3,.portfolio-card h2,.industry-copy h3,.project-band .case-copy h3,.case-copy h3,.article-row h3,.journal-tile h2,.mission-grid h2,.detail-card h2,.article-body h3{font-size:var(--type-title);line-height:1.22;letter-spacing:-.023em}
+.credential-card h3,.values-grid h3,.service-spec summary h2,.diagnostic-steps h3,.benefits strong{font-size:var(--type-subtitle);line-height:1.3;letter-spacing:-.015em}
+.hero-bottom>p,.page-hero p:last-child,.service-lead,.journal-hero .article-deck,.section-heading>p,.tech-top>p{font-size:var(--type-lead);line-height:1.6}
+.detail-card p:not(.eyebrow),.detail-card li,.about-feature p:not(.eyebrow),.mission-grid p:not(.eyebrow),.values-grid p,.faq p,.faq-panel p,.contact-info p,.form-intro,.portfolio-card>p,.credential-card p:not(.eyebrow),.spec-intro>p,.service-spec li,.case-detail p,.project-band .case-copy>p:not(.eyebrow),.industry-copy>p:not(.eyebrow),.benefits p,.article-body p,.article-body li,.journal-tile-copy p:not(.eyebrow),.cta-lower p,.diagnostic-steps ol{font-size:var(--type-body);line-height:var(--type-body-leading)}
+.article-body p,.article-body li{line-height:1.75}
+.eyebrow,.hero .eyebrow,.credential-card .eyebrow,.industry-copy .eyebrow,.project-band .case-copy .eyebrow,.journal-tile-copy .eyebrow,.article-row p{font-size:var(--type-label);line-height:1.45;letter-spacing:.065em;font-weight:700}
+.button,.text-link,.header nav,.hero-actions .button,.hero-secondary,.industry-copy .button,.industry-copy .text-link,.project-band .case-copy .text-link,.project-band .button.outline,.case-enquiry,.portfolio-card>.text-link,.integrated-footer .button,.cert-strip>a{font-size:var(--type-action);line-height:1.4}
+.header .nav-cta{align-self:center}
+.tile-label strong,.sector-row strong{font-family:var(--heading);font-size:var(--type-subtitle);line-height:1.25;font-weight:700}
+.tile-label small,.sector-row small,.case-source,.proof-head>span,.integrated-footer p,.footer-bottom,.journal-cover figcaption,.diagram-note{font-size:var(--type-caption);line-height:1.5}
+.metric strong{font-size:clamp(2.25rem,4.1vw,4rem);line-height:1.05;letter-spacing:-.025em}
+.metric>span{font-size:.875rem;line-height:1.4;font-weight:400}
+.faq summary,.faq-panel summary{font-size:1rem;line-height:1.45}
+.contact-grid label,.contact-grid input,.contact-grid select,.contact-grid textarea{font-size:1rem;line-height:1.5}
+.contact-grid form h2{font-size:var(--type-title)!important;line-height:1.25}
+.contact-grid .form-note,.contact-grid .form-intro{font-size:var(--type-body);line-height:1.6}
+.foot-grid p,.foot-grid a:not(.logo){font-size:.875rem;line-height:1.6}
+@media(min-width:651px) and (max-width:1024px){
+ :root{--type-display:clamp(2.5rem,5.2vw,3.5rem);--type-page:clamp(2.25rem,4.7vw,3.25rem);--type-section:clamp(1.875rem,3.8vw,2.5rem)}
+}
+@media(max-width:650px){
+ :root{
+  --type-display:clamp(2.125rem,10vw,2.625rem);
+  --type-page:clamp(2rem,8.6vw,2.5rem);
+  --type-section:clamp(1.625rem,7vw,1.875rem);
+  --type-title:clamp(1.125rem,5vw,1.375rem);
+  --type-subtitle:1.125rem;
+  --type-body:1rem;--type-lead:1rem;--type-action:.875rem;
+  --type-caption:.8125rem;--type-label:.75rem;
+ }
+ body:has(.hero) .hero h1{font-size:var(--type-display);line-height:1.06;letter-spacing:-.032em;text-wrap:balance}
+ body:has(.hero) .hero .eyebrow{font-size:var(--type-label);letter-spacing:.045em}
+ body:has(.hero) .hero-bottom>p{font-size:var(--type-body);line-height:1.55}
+ body:has(.hero) .hero-actions .hero-secondary{font-size:var(--type-action)}
+ body:has(.hero) .hero-actions .button{font-size:var(--type-action)}
+ .header .nav-cta{font-size:var(--type-action);padding:8px 10px}
+ body:has(.hero) .section-heading h2,body:has(.hero) .technology h2,body:has(.hero) .performance-content h2{font-size:var(--type-section);line-height:1.14}
+ .cta h2{font-size:var(--type-section)!important;line-height:1.14}
+ .cta .cta-lower p{font-size:var(--type-body);line-height:1.55}
+ .cta .button{font-size:var(--type-action)}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy h3,.project-band .case-copy h3{font-size:var(--type-title);line-height:1.25}
+ body:has(.hero) .project-proof .case-card:first-child .case-copy>p:not(.eyebrow){font-size:var(--type-body);line-height:1.55}
+ body:has(.hero) .project-proof>.button,body:has(.hero) .case-copy>.text-link{font-size:var(--type-action);line-height:1.4}
+ .portfolio-card>h2{font-size:var(--type-title);line-height:1.25}
+ .portfolio-card>p,.credentials-section .credential-card p:not(.eyebrow){font-size:var(--type-body);line-height:1.55}
+ .credentials-section .credential-card h3{font-size:var(--type-subtitle);line-height:1.3}
+ .portfolio-card>.text-link{font-size:var(--type-action);line-height:1.4}
+ .service-landing-hero h1,.page-hero h1,.journal-hero h1{overflow-wrap:break-word}
+ .tile-label strong{font-size:1rem;line-height:1.25}
+ .system-tile{gap:6px}
+ .tile-icon{flex-basis:22px}
+ .tile-arrow svg{width:11px;height:11px}
+ .sector-row strong{font-size:var(--type-title);line-height:1.25}
+ .sector-row small{font-size:.875rem;line-height:1.4}
+ .mobile-benefit-line{font-size:var(--type-action);line-height:1.5}
+ body:has(.hero) .blog-section .article-row h3{font-size:var(--type-subtitle);line-height:1.3}
+ body:has(.hero) .blog-section .section-heading>.text-link,body:has(.hero) .cert-strip>a{font-size:var(--type-action)}
+ body:has(.hero) .proof-head>span{font-size:var(--type-caption)}
+ .metric strong{font-size:clamp(1.875rem,8vw,2.5rem)}
+ .metric>span{font-size:.8125rem;line-height:1.35}
+ .mobile-whatsapp,.mobile-foot summary,.mobile-social a{font-size:var(--type-action);line-height:1.4}
+ .mobile-foot details>div{font-size:.875rem;line-height:1.6}
+ .footer-bottom{font-size:var(--type-label)}
+}
+@media(max-width:360px){.system-tile-grid{gap:0 11px}.tile-label strong{font-size:.9375rem}.tile-icon{flex-basis:19px}.tile-icon svg{width:19px;height:19px}.header .nav-cta{padding-inline:8px}}
