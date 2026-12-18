@@ -1,21 +1,13 @@
-# WORKCORP Nicaragua — V3
-Independent website redesign preview. Original logo and service images adapted from workcorpnicaragua.com. Original Figma V1 and V2 remain unchanged.
+# WORKCORP Nicaragua — V4 | Industrial Luxury
+An independent website redesign with cinematic, high-contrast industrial photography, oversized editorial type, a unique image for every service section, scroll-driven photo movement, restrained reveals and counters. V3 is preserved in the v3-archive branch.
 
-## Run locally
-Open index.html or serve the folder with `python -m http.server 8000`. No build tools or external JavaScript dependencies. Pages: index.html, servicios.html, nosotros.html, contacto.html.
+## Run
+Static HTML/CSS/JavaScript, no runtime dependencies. Run `python -m http.server 8000` or use GitHub Pages on main / root.
+Five pages: Inicio, Nosotros, Soluciones, Blog, Contacto. Blog links open the existing corporate articles.
 
-## Design
-- Original blue/silver logo, dark navy and electric blue.
-- Interactive conceptual isometric infrastructure model (Canvas 2D, not live telemetry or an actual digital twin).
-- Six service ecosystems, reduced-motion support, responsive navigation, lazy-loaded images and a no-JS link fallback.
-- Native form validation; the form prepares a draft in the visitor's email application. No automatic submission, backend, tracking or personal-data storage.
-- Static GitHub Pages compatible: Settings → Pages → Deploy from a branch → main / root. Preview marked noindex; remove noindex only after approval and production launch.
-
-## Content sources and checks before launch
-- https://workcorpnicaragua.com/
-- https://workcorpnicaragua.com/servicios/
-- https://workcorpnicaragua.com/sobre-nosotros/
-- Certification titles are self-reported on the existing company site, not independently verified. Confirm credentials and rights to logos/images before launch.
-- Confirm actual project statistics, approved case studies and testimonials, postal address, service availability and consultation offer. No invented metric, project or endorsement included.
-- Configure a verified contact backend with spam controls, privacy information, consent where appropriate, and analytics after approval.
-- Before production: confirm metadata, sitemap, canonical URLs, security headers and field performance on final host; check accessibility and Core Web Vitals. The preview's noindex intentionally prevents indexing.
+## Content and approval
+- Brand logo and service imagery from https://workcorpnicaragua.com/ and its published services/About pages. New hero and fire suppression imagery are illustrative concepts, not depictions of verified WORKCORP sites or projects.
+- Figures supplied for the redesign: 876+ projects, 15+ years, 35+ partners and 2,569+ clients. Attributed to WORKCORP; confirm before production. Brand names and credential titles appeared on the existing site; their relationships/certifications are not independently verified.
+- The contact form prepares a mailto draft after validation. Nothing is submitted automatically, and no backend, tracking or personal-data storage is present. Verify business address, credentials, image rights, privacy needs and form endpoint before replacing the production site.
+- Preview noindex is intentional. Remove only after approval; then add production canonical URLs, sitemap and final hosting security configuration.
+- Respect reduced-motion preference, keyboard focus, lazy-loaded service images, static content without JS.
