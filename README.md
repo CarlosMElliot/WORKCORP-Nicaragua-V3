@@ -56,3 +56,6 @@ Previous version preserved in GitHub `v5.5.1-archive`. Graphite and mineral pape
 
 ### V6.1 — Typography system
 V6.0 archived in `v6.0-archive`. Shared fluid type tokens unify IBM Plex Sans Bold headings and Inter body type across the 15 public pages. Primary mobile copy is 16 CSS px, with smaller captions and navigation by design. Headline tracking and leading are gentler, titles use balanced wrapping where supported, and technical descriptions remain fully available. No content or contact-flow changes.
+
+### V6.2 — card baselines and action-label polish
+V6.1 archived on `v6.1-archive`. Closing diagnostic button now inherits the same action font rather than the enlarged decorative span styling. Project details separate Enfoque and Alcance del proyecto labels from 16px left-aligned body copy; existing documented project scope is unchanged. Row subgrids synchronize project headings, descriptions, links, CTA and sources on multi-column layouts, and align other service, credential, sector and journal cards. A flex fallback preserves full text on older browsers. Footer columns use common top alignment; preview wording removed from visible footer (preview metadata remains noindex).

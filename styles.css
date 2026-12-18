@@ -862,3 +862,73 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
  .footer-bottom{font-size:var(--type-label)}
 }
 @media(max-width:360px){.system-tile-grid{gap:0 11px}.tile-label strong{font-size:.9375rem}.tile-icon{flex-basis:19px}.tile-icon svg{width:19px;height:19px}.header .nav-cta{padding-inline:8px}}
+
+/* V6.2 — consistent action typography and editorial card baselines. */
+.cta .button>span.desktop-wording,.cta .button>span.mobile-wording{
+ font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit
+}
+.cta .button.white{font-size:var(--type-action);font-weight:700;min-height:52px;padding:14px 19px;gap:14px;align-items:center}
+.cta .button.white>.arrow-icon,.cta .button.white>span:last-child .arrow-icon{width:17px;height:17px}
+.cta .button.white>span:last-child{flex:none}
+.footer-bottom{justify-content:flex-start;align-items:center;text-align:left;margin-top:30px}
+.foot-grid{align-items:start;gap:clamp(20px,3vw,45px)}
+.foot-grid>div{min-width:0;text-align:left;align-self:start}
+.foot-grid h3{margin:0 0 14px;font-size:1rem;line-height:1.35}
+.foot-grid h2{font-size:clamp(1.25rem,1.8vw,1.65rem);line-height:1.2;margin:17px 0 0;text-wrap:balance}
+.foot-grid p,.foot-grid a:not(.logo){margin:0 0 8px}
+.case-copy,.case-detail,.industry-copy,.portfolio-card,.credential-card,.journal-tile-copy{text-align:left;align-items:stretch}
+.case-copy h3,.industry-copy h3,.portfolio-card h2,.credential-card h3,.journal-tile h2{text-wrap:pretty;text-align:left}
+.case-copy>p,.case-detail p,.industry-copy>p,.portfolio-card>p,.credential-card>p,.journal-tile-copy>p{text-align:left;text-wrap:pretty}
+.case-detail{gap:16px}
+.case-detail p{display:flex;flex-direction:column;gap:5px;min-width:0;align-self:start}
+.case-detail strong{display:block;font-family:Inter,Arial,sans-serif;font-weight:700;font-size:.875rem;line-height:1.4;color:#253844}
+.case-detail p span{font-size:var(--type-body);line-height:var(--type-body-leading)}
+.case-copy>.text-link{margin-top:auto;align-self:flex-start;min-height:44px;align-items:center}
+.case-copy>.case-enquiry{min-height:48px;font-weight:700;justify-content:space-between;align-items:center}
+.case-copy>.case-source{margin-top:0;align-self:flex-start;min-height:32px}
+.case-media{min-height:0}
+.case-full .case-copy{padding:16px 0 0}
+.case-full .case-copy .eyebrow{margin:0}
+.industry-copy>.button{align-self:flex-start}
+.journal-tile-copy>.text-link{margin-top:auto;align-self:flex-start;min-height:44px}
+.portfolio-card>.text-link{align-self:flex-start;min-height:44px}
+
+/* Subgrid shares the title, descriptions, related link, CTA and source rows
+   between neighboring cards. On older engines, the flex fallback retains
+   equal-height cards and bottom-aligned actions without truncating text. */
+@supports(grid-template-rows:subgrid){
+ @media(min-width:651px){
+  .case-grid{row-gap:12px}
+  .case-card.case-full{display:grid;grid-template-rows:subgrid;grid-row:span 8;align-items:start}
+  .case-full .case-copy{display:grid;grid-template-rows:subgrid;grid-row:span 7;gap:inherit;padding:0;align-items:start}
+  .case-full .case-detail{display:grid;grid-template-rows:subgrid;grid-row:span 2;gap:inherit;align-items:start}
+  .case-card.case-featured{display:grid;grid-template-rows:subgrid;grid-row:span 6;align-items:start}
+  .case-featured .case-copy{display:grid;grid-template-rows:subgrid;grid-row:span 5;gap:inherit;padding:0;align-items:start}
+  .case-copy>.text-link,.case-copy>.case-source,.case-copy>.case-enquiry{margin:0;align-self:stretch}
+  .case-copy>.text-link,.case-copy>.case-source{justify-self:start}
+  .case-copy>.case-enquiry{width:100%}
+  .portfolio-card{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-items:start;gap:inherit}
+  .portfolio-card>.text-link{margin:0;align-self:stretch;justify-self:start}
+  .credential-card{display:grid;grid-template-rows:subgrid;grid-row:span 4;align-items:start;gap:inherit}
+  .credential-card .credential-icon,.credential-card h3,.credential-card p{margin:0}
+ }
+ @media(min-width:901px){
+  .industry-card{display:grid;grid-template-rows:subgrid;grid-row:span 6;align-items:start}
+  .industry-copy{display:grid;grid-template-rows:subgrid;grid-row:span 5;padding:0;gap:inherit;align-items:start}
+  .industry-copy>.text-link,.industry-copy>.button{margin:0;align-self:stretch;justify-self:start;min-height:44px}
+  .journal-tile{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-items:start}
+  .journal-tile-copy{display:grid;grid-template-rows:subgrid;grid-row:span 4;gap:inherit;align-items:start}
+  .journal-tile-copy>.text-link{margin:0;align-self:stretch;justify-self:start}
+ }
+}
+@media(max-width:650px){
+ .case-grid{grid-template-columns:1fr}
+ .case-full .case-copy{padding:14px 0 10px;gap:12px}
+ .case-full .case-copy>.text-link,.case-full .case-copy>.case-source{align-self:flex-start;justify-content:flex-start;margin:0}
+ .case-full .case-copy>.case-enquiry{width:100%;justify-content:space-between}
+ .case-detail{gap:12px}
+ .case-detail strong{font-size:.875rem}
+ .credentials-section .credential-card{align-items:flex-start;text-align:left}
+ .footer-bottom{justify-content:center;text-align:center;margin-top:10px}
+ .cta .button.white{font-size:var(--type-action);min-height:48px;padding:12px 16px}
+}
