@@ -13,3 +13,5 @@ Five pages: Inicio, Nosotros, Soluciones, Blog, Contacto. Blog links open the ex
 - Respect reduced-motion preference, keyboard focus, lazy-loaded service images, static content without JS.
 
 V4.1 restores the ten original FAQ topics and the About page's published 879+ connections figure, alongside the original 2,569+ customer figure. The “100% calidad” phrase is presented as a commitment, not an independently measured statistic. The four flagship services are linked directly from the homepage; the original official corporate PDF is linked from About, verified accessible at the time of the update.
+
+V4.2: the FAQ uses a two-column editorial layout with ten keyboard-accessible native accordions. The journal now has three original local articles rather than links to the prior website; these are general introductory articles, not independently verified project case studies.
