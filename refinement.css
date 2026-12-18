@@ -1,0 +1,64 @@
+/* V6.14.3 — transparent navigation, authentic photography, contact conversion. */
+@media(min-width:651px){
+ body:has(.hero) .header{position:fixed;inset:0 0 auto;transition:background .22s,backdrop-filter .22s;z-index:60}
+ body:has(.hero) .header.is-scrolled{background:rgba(12,21,30,.88);border-bottom:1px solid #8197b12e;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+ body:has(.hero) .header.is-scrolled .nav-shell{min-height:72px}
+ body:has(.hero) .header.is-scrolled .nav-cta{background:#0b1526c9}
+ body:has(.hero) main [id]{scroll-margin-top:92px}
+}
+@media(prefers-reduced-motion:reduce){body:has(.hero) .header{transition:none}}
+/* Keep both panoramic hospital photographs in their native proportions. */
+.project-showcase .showcase-case-photo{align-self:center;aspect-ratio:auto;background:transparent}
+.project-showcase .showcase-case-photo>img{width:100%;height:auto;object-fit:contain}
+.project-showcase .showcase-case-double{height:auto;display:grid;grid-template-columns:1fr;gap:7px}
+.project-showcase .showcase-case-double img{width:100%;height:auto;object-fit:contain}
+.project-showcase .showcase-case-photo{clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+/* Contact: a compact, direct conversation on the left; a high-contrast form on the right. */
+.contact-experience{background:#111b23}
+.contact-experience .contact-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:start;padding-block:clamp(48px,6vw,94px)}
+.contact-experience .contact-info{min-width:0;padding:10px 0 0}
+.contact-info h1{font-size:clamp(2.6rem,5.2vw,5.4rem);line-height:1.05;letter-spacing:-.045em;margin:14px 0 20px;max-width:13ch;text-wrap:balance}
+.contact-info h1 em{font-style:normal;color:#80baff}
+.contact-experience .contact-info .contact-lead{font-size:clamp(1.0625rem,1.4vw,1.28rem);max-width:34ch;line-height:1.62;margin:0 0 32px;color:#d0dce6}
+.contact-quick{border-top:1px solid #526573;padding-top:24px;max-width:490px}
+.contact-experience .contact-quick h2,.contact-experience .diagnostic-steps h2{font-size:1.25rem;letter-spacing:-.015em;line-height:1.3;margin:0 0 16px}
+.contact-experience .whatsapp-panel{max-width:100%;margin:0;gap:10px}
+.contact-experience .whatsapp-link{padding:13px 18px;min-height:56px;color:#ecf9f1;background:#142c27;border:1px solid #397253;display:flex;align-items:center;justify-content:flex-start;gap:14px;font-size:1rem;transition:background .2s,border-color .2s;margin:0}
+.contact-experience .whatsapp-link:hover{background:#1e4733;border-color:#71c795}
+.contact-experience .whatsapp-mark{width:25px;height:25px;color:#53dc8c;flex:none}
+.contact-experience .whatsapp-link .arrow-icon{margin-left:auto;color:#a6d9b8;flex:none}
+.contact-experience .diagnostic-steps{margin:30px 0 0;border:0;border-top:1px solid #526573;padding:24px 0 0;max-width:490px}
+.contact-experience .diagnostic-steps ol{display:grid;gap:9px;list-style:none;padding:0;counter-reset:diagnostic}
+.contact-experience .diagnostic-steps li{counter-increment:diagnostic;display:flex;align-items:center;gap:12px;color:#cbd6e1;line-height:1.45}
+.contact-experience .diagnostic-steps li::before{content:counter(diagnostic);display:grid;place-items:center;background:#163e64;color:#c8e4ff;min-width:30px;height:30px;border-radius:50%;font-weight:700;font-size:.85rem}
+.contact-experience #contact-form{min-width:0;background:#f5f4f0;color:#192731;color-scheme:light;border:0;border-top:4px solid #0966ce;padding:clamp(24px,3.5vw,50px);box-shadow:0 16px 48px #0002}
+.contact-experience #contact-form h2{font-size:clamp(1.65rem,2.6vw,2.5rem)!important;line-height:1.2;margin:0 0 9px;letter-spacing:-.025em}
+.contact-experience #contact-form .form-intro{color:#52606c;margin:0 0 25px;font-size:1rem}
+.contact-experience #contact-form label{color:#233641;margin-bottom:17px;font-size:.94rem}
+.contact-experience #contact-form :is(input,select,textarea){background:#fff;color:#14242f;border:1px solid #b9c6ce;min-height:49px;border-radius:2px;padding:12px;margin-top:7px;font-size:1rem}
+.contact-experience #contact-form :is(input,textarea)::placeholder{color:#64727d}
+.contact-experience #contact-form :is(input,select,textarea):focus{border-color:#075fc6;outline:2px solid #075fc64d;outline-offset:1px}
+.contact-experience #contact-form button{min-height:54px;color:white;background:#075cc5;justify-content:center;gap:12px}
+.contact-experience #contact-form .form-note,.contact-experience #form-status{font-size:.88rem;color:#445662;line-height:1.55}
+.contact-experience #contact-form .form-note a{color:#075aab;text-decoration:underline;text-underline-offset:3px}
+.contact-details{background:#e7edf0;color:#172630;padding:clamp(28px,4vw,52px) 0}
+.contact-details-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.contact-details h2{font-size:1.25rem;margin:0 0 14px}
+.contact-details p,.contact-details a{font-size:1rem;color:#344b5b;line-height:1.6;margin:5px 0;display:block;overflow-wrap:anywhere}
+.contact-details a{color:#075aab;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.contact-experience .contact-layout{gap:28px}}
+@media(max-width:650px){
+ .contact-experience .contact-layout{grid-template-columns:1fr;gap:30px;padding:36px 0 45px}
+ .contact-experience .contact-info{padding:0;text-align:center}
+ .contact-info h1{font-size:clamp(2.3rem,9vw,3rem);margin:12px auto 16px}
+ .contact-experience .contact-info .contact-lead{margin:0 auto 25px}
+ .contact-quick,.contact-experience .diagnostic-steps{margin-inline:auto}
+ .contact-experience .contact-quick h2,.contact-experience .diagnostic-steps h2{font-size:1.15rem}
+ .contact-experience .whatsapp-link{justify-content:center;position:relative;padding-inline:28px}
+ .contact-experience .whatsapp-link .arrow-icon{position:absolute;right:12px;width:15px;height:15px;margin:0}
+ .contact-experience .diagnostic-steps li{justify-content:center;font-size:.96rem}
+ .contact-experience #contact-form{padding:24px 19px}
+ .contact-experience #contact-form label{margin-bottom:16px}
+ .contact-details-grid{grid-template-columns:1fr;text-align:center;gap:24px}
+ .contact-details-grid>div+div{border-top:1px solid #aebdc6;padding-top:22px}
+}

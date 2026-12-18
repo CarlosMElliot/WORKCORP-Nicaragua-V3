@@ -31,7 +31,7 @@ if(form){
  submit.disabled=true;
  fetch('/api/lead',{headers:{Accept:'application/json'},cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{enabled=data?.enabled===true}).catch(()=>{}).finally(()=>{
   ready=true;submit.disabled=false;
-  if(!enabled){intro.textContent='En esta vista previa, prepara tu solicitud por correo o escríbenos por WhatsApp.';submit.firstChild.textContent='Preparar solicitud por correo ';}
+  if(!enabled){intro.textContent='Completa los datos para preparar tu solicitud por correo, o escríbenos por WhatsApp.';submit.firstChild.textContent='Preparar solicitud por correo ';}
  });
  form.addEventListener('submit',async e=>{
   e.preventDefault();if(!ready||!form.reportValidity())return;
@@ -111,4 +111,11 @@ if(brandWindow&&brandMotion){
  desktop.addEventListener('change',syncBrand);
  document.addEventListener('visibilitychange',syncBrand);
  syncBrand();
+}
+
+// The desktop home navigation stays over the hero and gains a translucent surface on scroll.
+if(document.querySelector('.hero')){
+ const header=document.querySelector('.header');
+ const syncHeader=()=>header?.classList.toggle('is-scrolled',window.scrollY>32);
+ addEventListener('scroll',syncHeader,{passive:true});syncHeader();
 }
