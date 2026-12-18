@@ -76,18 +76,3 @@ for(const studio of document.querySelectorAll('[data-engineering]')){
   });
  });
 }
-
-// Hero imagery changes only on request; no autoplay or motion on reduced-motion devices.
-const heroSwitcher=document.querySelector('.hero-scene-switch');
-if(heroSwitcher){
- const controls=[...heroSwitcher.querySelectorAll('[data-hero-scene]')],frames=[...document.querySelectorAll('[data-hero-frame]')];let request=0;
- function selectHero(key){
-  const next=frames.find(f=>f.dataset.heroFrame===key);if(!next)return;
-  const id=++request;
-  const apply=()=>{if(id!==request)return;for(const f of frames)f.classList.toggle('is-active',f===next);for(const b of controls)b.setAttribute('aria-pressed',String(b.dataset.heroScene===key));};
-  if(!next.getAttribute('src'))next.src=next.dataset.src;
-  if(next.complete&&next.naturalWidth){apply();return;}
-  next.decode().then(apply).catch(()=>{if(id===request)request++;});
- }
- controls.forEach(b=>b.addEventListener('click',()=>selectHero(b.dataset.heroScene)));
-}
