@@ -65,3 +65,6 @@ V6.2 archived on `v6.2-archive`. Replaced generic certificate icons with issuer 
 
 ### V6.4 — centered mobile identity
 V6.3 preserved in `v6.3-archive`. At phone widths the homepage hero has only the authentic centered WORKCORP logo, existing headline and subheadline on a dark photographic backdrop; the sticky header retains the diagnostic CTA and navigation. Centered promotional headings, copy, credential logos, standalone project and journal introductions, and key actions. Retained left alignment for technical descriptions/lists, contact forms, FAQ questions and compact navigation rows. Desktop presentation and content remain unchanged.
+
+### V6.5 — seamless mobile homepage
+V6.4 archived in `v6.4-archive`. On phone widths the homepage no longer has a separate header bar, duplicate brand logo, or diagnostic button. A single floating, keyboard-accessible hamburger overlays the hero with its existing menu, including a direct free diagnostic link. The menu stays accessible when scrolling. Desktop and internal page navigation remain unchanged.

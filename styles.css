@@ -979,3 +979,19 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
  .portfolio-card>h2,.portfolio-card>p,.sector-row>span,.system-tile,.contact-grid form,.diagnostic-steps,.faq-panel,.faq summary,.service-spec,.article-body,.journal-body,.article-row{text-align:left}
  .diagnostic-steps ol,.service-spec ul,.article-body ul,.article-body ol{text-align:left}
 }
+
+/* V6.5 — uninterrupted mobile homepage; menu overlays the hero. */
+.header nav .home-menu-diagnostic{display:none}
+@media(max-width:650px){
+ body:has(.hero) .header{position:fixed;inset:0 0 auto;z-index:60;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border:0;pointer-events:none}
+ body:has(.hero) .header .nav-shell{min-height:60px;justify-content:flex-end;width:calc(100% - 2*var(--gutter));pointer-events:none}
+ body:has(.hero) .header .logo,body:has(.hero) .header .nav-cta,body:has(.hero) .reading-progress{display:none}
+ body:has(.hero) .header .menu{pointer-events:auto;display:grid;place-content:center;gap:5px;width:48px;height:48px;padding:0;margin:0;border-radius:50%;background:rgba(11,20,29,.76);color:white}
+ body:has(.hero) .header .menu span{margin:0;width:23px;height:2px;background:currentColor;transition:transform .2s ease}
+ body:has(.hero) .header .menu[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+ body:has(.hero) .header .menu[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+ body:has(.hero) .header nav{pointer-events:auto;top:60px;max-height:calc(100dvh - 66px);overflow:auto;background:#101820f7;border:1px solid #35434d;margin-inline:var(--gutter);padding:12px 18px;border-radius:3px;box-shadow:0 12px 24px #0006;gap:0}
+ body:has(.hero) .header nav a{font-size:1rem;min-height:44px}
+ body:has(.hero) .header nav .home-menu-diagnostic{display:block;padding:14px 12px;background:var(--blue);color:#fff;margin-top:8px;text-align:center;font-weight:700}
+ body:has(.hero) .hero-content{padding-top:70px;padding-bottom:46px}
+}
