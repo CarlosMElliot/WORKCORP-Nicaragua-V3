@@ -88,3 +88,27 @@ if(orbitGrid&&!reduced.matches&&'IntersectionObserver' in window){
  },{threshold:.12});
  observer.observe(orbitGrid);
 }
+
+
+// The entire desktop logo strip is a discreet, keyboard-accessible pause/resume surface.
+const brandWindow=document.querySelector('.brand-window'), brandMotion=document.querySelector('.brand-motion-surface');
+if(brandWindow&&brandMotion){
+ let inView=false, userPaused=false;
+ const desktop=matchMedia('(min-width:651px)');
+ const syncBrand=()=>{
+  const canAnimate=desktop.matches&&!reduced.matches;
+  brandWindow.classList.toggle('brand-running',canAnimate&&inView&&!userPaused&&!document.hidden);
+  brandMotion.setAttribute('aria-pressed',String(userPaused));
+  brandMotion.setAttribute('aria-label',userPaused?'Reanudar animación de marcas':'Pausar animación de marcas');
+  brandMotion.title=userPaused?'Reanudar animación de marcas':'Pausar animación de marcas';
+ };
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{inView=entries.some(e=>e.isIntersecting);syncBrand()},{threshold:.1});
+  observer.observe(brandWindow);
+ }else{inView=true}
+ brandMotion.addEventListener('click',()=>{userPaused=!userPaused;syncBrand()});
+ reduced.addEventListener('change',syncBrand);
+ desktop.addEventListener('change',syncBrand);
+ document.addEventListener('visibilitychange',syncBrand);
+ syncBrand();
+}

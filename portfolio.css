@@ -1,14 +1,35 @@
 /* V6.14 — image-led services and an editorial portfolio; scoped to overview pages. */
-/* Without pause buttons, logo marks remain still and all are visible. Orbit motion ends in 4.8s. */
-body:has(.hero) .brand-track{width:100%;display:block;animation:none!important;transform:none;will-change:auto}
-body:has(.hero) .brand-group{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));width:100%}
-body:has(.hero) .brand-item{width:100%;min-width:0;height:100px;padding:10px 12px;border:1px solid #e2e6ed}
-body:has(.hero) .brand-item img{max-width:100%;max-height:78px;filter:none;opacity:1}
-body:has(.hero) .brand-window{overflow:visible;scroll-snap-type:none}
+/* Monochrome brand marquee; the strip itself is the motion control, with no persistent badge. */
+body:has(.hero) .brand-window{position:relative;overflow:hidden;scroll-snap-type:none}
+body:has(.hero) .brand-track{width:max-content;display:flex;animation:brand-move 42s linear infinite;animation-play-state:paused;will-change:transform}
+body:has(.hero) .brand-window.brand-running .brand-track{animation-play-state:running}
+body:has(.hero) .brand-window:hover .brand-track,body:has(.hero) .brand-window:focus-within .brand-track{animation-play-state:paused}
+body:has(.hero) .brand-group{display:flex;flex:none;width:auto}
+body:has(.hero) .brand-item{width:clamp(170px,17vw,255px);flex:0 0 clamp(170px,17vw,255px);min-width:0;height:128px;padding:12px 23px;border:1px solid #e2e6ed}
+body:has(.hero) .brand-item img{max-width:190px;max-height:104px;filter:grayscale(1);opacity:.91;transition:filter .25s,opacity .25s;mix-blend-mode:multiply}
+body:has(.hero) .brand-window:hover .brand-item:hover img{filter:grayscale(1);opacity:1}
+.brand-motion-surface{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;padding:0}
+.brand-motion-surface:focus-visible{outline:3px solid #075cc4;outline-offset:-4px}
 .orbit-grid.orbit-visible .orbit-glyph{animation-duration:4.2s}
 .orbit-grid.orbit-visible .orbit-ring{animation:orbit-rotate 4.2s ease-in-out both;animation-delay:var(--orbit-delay,0ms)}
-@media(max-width:900px){body:has(.hero) .brand-group{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:650px){body:has(.hero) .brand-item{height:57px;padding:6px 7px}body:has(.hero) .brand-item img{max-height:43px}}
+/* User-initiated animation adds life after the brief entry without permanent autoplay. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .orbit-grid.orbit-visible .orbit-service:hover .orbit-glyph{animation:orbit-hover 3s ease-in-out infinite}
+ .orbit-grid.orbit-visible .orbit-service:hover .orbit-ring{animation:orbit-rotate 5s linear infinite}
+}
+@media(max-width:650px),(prefers-reduced-motion:reduce){
+ body:has(.hero) .brand-window{overflow:visible}
+ body:has(.hero) .brand-track{width:100%;display:block;animation:none!important;transform:none;will-change:auto}
+ body:has(.hero) .brand-group{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+ body:has(.hero) .brand-group[aria-hidden="true"]{display:none}
+ body:has(.hero) .brand-item{width:100%;min-width:0;height:100px;padding:10px 12px;border:1px solid #e2e6ed}
+ body:has(.hero) .brand-item img{max-width:100%;max-height:78px;filter:grayscale(1);opacity:.91}
+ .brand-motion-surface{display:none}
+}
+@media(max-width:650px){
+ body:has(.hero) .brand-item{height:57px;padding:6px 7px}
+ body:has(.hero) .brand-item img{max-height:43px}
+}
 @media(prefers-reduced-motion:reduce){.orbit-grid.orbit-visible .orbit-glyph,.orbit-grid.orbit-visible .orbit-ring{animation:none!important}}
 .service-showcase,.project-showcase{--show-copy:clamp(1.0625rem,1.2vw,1.125rem);--show-title:clamp(1.45rem,2.15vw,2rem);--show-gap:clamp(24px,3vw,44px)}
 .showcase-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.75fr);gap:clamp(30px,6vw,90px);align-items:end;padding:clamp(48px,6.5vw,88px) 0 38px}
