@@ -59,3 +59,6 @@ V6.0 archived in `v6.0-archive`. Shared fluid type tokens unify IBM Plex Sans Bo
 
 ### V6.2 — card baselines and action-label polish
 V6.1 archived on `v6.1-archive`. Closing diagnostic button now inherits the same action font rather than the enlarged decorative span styling. Project details separate Enfoque and Alcance del proyecto labels from 16px left-aligned body copy; existing documented project scope is unchanged. Row subgrids synchronize project headings, descriptions, links, CTA and sources on multi-column layouts, and align other service, credential, sector and journal cards. A flex fallback preserves full text on older browsers. Footer columns use common top alignment; preview wording removed from visible footer (preview metadata remains noindex).
+
+### V6.3 — Credential issuer logos
+V6.2 archived on `v6.2-archive`. Replaced generic certificate icons with issuer marks extracted from page 23 of the supplied corporate portfolio, reusing the Hikvision asset for its two distinct credentials. Open Ingeniería is the documented NFPA 101 course provider; the course is not represented as an NFPA-issued certification. Preserved the credential wording, evidence link, aligned responsive grid and original mark proportions. Credential currency remains subject to verification.
