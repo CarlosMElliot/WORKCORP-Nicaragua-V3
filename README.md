@@ -74,3 +74,6 @@ V6.5 archived as `v6.5-archive`. Unified mobile centering for all page copy, art
 
 ### V6.7 — immersive desktop hero
 V6.6 archived in `v6.6-archive`. Desktop homepage now opens on a full-bleed data-center image with a dark contrast gradient, integrated transparent navigation, two-line outcome-led headline, concise service wording and one primary lead CTA. A single, brief decorative light pass respects reduced motion. The centered phone hero preserves its previous headline, supporting copy, logo, hamburger and alignment. All other pages retain the existing visual system.
+
+### V6.8 — cinematic engineering identity
+V6.7 preserved in `v6.7-archive`. Homepage hero alone now features a distinctly angled visual field, short business-continuity message and three selectable conceptual editorial photographs (connectivity, energy, security). The images are illustrative, AI-generated, and not evidence of WORKCORP staff or completed projects; documented projects remain separate. Image changes are user-triggered, not autoplayed; non-primary images load on demand. Reduced-motion settings disable transitions. Phone widths retain the centered logo, concise headline and supporting line, with hamburger-only navigation. Other page content and navigation are unchanged.

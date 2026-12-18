@@ -1113,3 +1113,47 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
  .hero .hero-media::after{animation:none!important;opacity:0!important}
  .hero .hero-media img{transform:none!important}
 }
+
+/* V6.8 — WORKCORP cinematic signature: one narrative, three visual disciplines. */
+.hero .hero-cinematic .hero-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .65s ease;filter:saturate(.88) contrast(1.05);transform:none;will-change:auto}
+.hero .hero-cinematic .hero-frame.is-active{opacity:1}
+.hero-scene-switch{display:none}
+@media(min-width:651px){
+ body:has(.hero) .hero{min-height:clamp(690px,92svh,1000px);background:#0a141d}
+ body:has(.hero) .hero-content{padding:130px 0 120px;z-index:1}
+ .hero .hero-cinematic{inset:0 0 0 27%;clip-path:polygon(20% 0,100% 0,100% 100%,0 100%);background:#112334}
+ .hero .hero-cinematic .hero-frame{object-position:69% center}
+ .hero .hero-shade{background:linear-gradient(90deg,#0a141d 0%,#0a141d 24%,#0a141df8 32%,#0a141dc9 42%,#0a141d55 63%,#0a141d0b 90%),linear-gradient(0deg,#0a141def 0%,#0a141d65 15%,transparent 36%)}
+ .hero .hero-cinematic::after{animation:none;opacity:1;transform:none;inset:0;background:linear-gradient(143deg,transparent 0%,transparent 29.8%,#2d8eff30 30%,transparent 30.2%);pointer-events:none}
+ .hero .hero-content h1{font-size:clamp(2.8rem,4.5vw,5.6rem);line-height:1.04;letter-spacing:-.047em;max-width:12.5em;text-wrap:initial;margin:0 0 24px;text-shadow:0 4px 20px #0005}
+ .hero .hero-desktop-title>em{color:#55a4ff}
+ .hero .hero-bottom>p{font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.55;max-width:40ch;margin-bottom:24px}
+ .hero .eyebrow{margin-bottom:25px}
+ .hero .blue-dash{width:30px;height:3px;transform:skewX(-32deg);background:#418fff}
+ .hero-scene-switch{display:none;position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:var(--max)}
+ .js .hero-scene-switch{display:grid}
+ .hero-scene-switch button{position:relative;min-height:52px;background:transparent;border:0;border-top:1px solid #a9bcd86b;color:#d8e2ec;text-align:left;padding:13px 0 0;font:inherit;font-size:.87rem;font-weight:650;cursor:pointer;transition:color .2s}
+ .hero-scene-switch button::before{position:absolute;content:"";width:0;height:3px;top:-2px;left:0;background:#4e9dff;transition:width .35s ease}
+ .hero-scene-switch button[aria-pressed=true]{color:white}
+ .hero-scene-switch button[aria-pressed=true]::before{width:100%}
+ .hero-scene-switch button:hover{color:#86bfff}
+ .hero-scene-switch button:focus-visible{outline:2px solid #85c7ff;outline-offset:5px}
+}
+@media(min-width:651px) and (max-width:1024px){
+ .hero .hero-content h1{font-size:clamp(2.6rem,5.1vw,4rem)}
+ .hero .hero-cinematic{inset:0 0 0 16%}
+ .hero .hero-shade{background:linear-gradient(90deg,#0a141dfb 0%,#0a141de6 35%,#0a141d90 61%,#0a141d28 100%),linear-gradient(0deg,#0a141df0,transparent 27%)}
+ .hero-scene-switch{gap:14px;bottom:24px}
+}
+@media(max-width:650px){
+ body:has(.hero) .hero{min-height:clamp(430px,68svh,580px)}
+ .hero .hero-cinematic{inset:0}
+ .hero .hero-cinematic .hero-frame{object-position:68% center}
+ .hero .hero-shade{background:linear-gradient(180deg,#07111be8,#07111bc9 48%,#07111bf5)}
+ body:has(.hero) .hero h1{max-width:18ch;font-size:clamp(1.9rem,7.5vw,2.65rem);line-height:1.1}
+ .hero .hero-mobile-title>em{display:block;font-style:normal;color:#70b3ff}
+ body:has(.hero) .hero .hero-bottom{max-width:30ch}
+ body:has(.hero) .hero-content{gap:19px}
+ .hero .hero-cinematic .hero-frame:not(:first-child){display:none}
+}
+@media(prefers-reduced-motion:reduce){.hero .hero-frame,.hero-scene-switch button::before{transition:none!important}}
