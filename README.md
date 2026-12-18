@@ -21,3 +21,5 @@ V4.3 replaces the eight textual brand labels with the exact brand image assets p
 V4.4: the journal adds three distinct generated conceptual photographs (not verified client projects), original workflow diagrams, topical icons, editorial cards and practical planning checklists. Diagrams are conceptual; they do not represent actual system configurations or verified performance data.
 
 V4.5: replaced the external presentation link with the exact user-supplied 26-page premium presentation, hosted locally and available for download. The previous presentation is no longer linked.
+
+V4.6: descriptive Spanish page metadata, service-focused headings and introduction, social preview metadata and Organization structured data. The preview remains intentionally noindex; review canonical domain, legacy URL mapping, sitemap and search console before publication. qa-responsive.html is an internal noindex test harness (exclude from production). Its tests check rendered iframe widths, document overflow, headings and mobile menu interactions; they do not substitute for real device/Safari or Core Web Vitals testing.
