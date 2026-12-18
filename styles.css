@@ -672,3 +672,106 @@ body:has(#contact-form) .page-hero h1{font-size:clamp(2.65rem,4.4vw,4rem);line-h
  .cta .button .desktop-wording{display:none}
  .cta .button .mobile-wording{display:inline;flex:0 1 auto;min-width:0;white-space:normal}
 }
+
+/* V6 — WORKCORP / precision in motion.
+   Logo-inspired diagonal cut, mineral paper, graphite and blue reserved for action.
+   No additional copy, decorative counters or new image claims. */
+:root{
+ --black:#101820;--surface:#19232b;--blue:#075dd4;--blue-dark:#084ba7;
+ --paper:#f4f3ef;--ink:#18232c;--steel:#a7b5bd;--muted:#c4cdd2;
+ --rule:#35434d;--signature-cut:clamp(28px,5vw,82px);
+}
+.header{background:#101820f5;border-bottom:1px solid #ffffff20}
+.reading-progress{height:2px}
+.hero{background:var(--paper);color:var(--ink);min-height:clamp(570px,calc(88svh - 82px),780px);isolation:isolate}
+.hero .hero-media{inset:0 0 0 47%;clip-path:polygon(var(--signature-cut) 0,100% 0,100% 100%,0 100%,0 var(--signature-cut));background:#162432}
+.hero-media img{object-position:76% center;filter:saturate(.65) contrast(1.04);transform:none}
+.hero .hero-shade{inset:0 0 0 47%;background:linear-gradient(90deg,#10182024,transparent 40%);clip-path:polygon(var(--signature-cut) 0,100% 0,100% 100%,0 100%,0 var(--signature-cut))}
+.signature-edge{position:absolute;z-index:0;top:0;left:47%;width:var(--signature-cut);height:var(--signature-cut);background:var(--blue);clip-path:polygon(0 0,100% 0,0 100%);pointer-events:none}
+.hero-content{padding:64px 0;width:min(var(--max),100% - 2*var(--gutter));pointer-events:none}
+.hero-content>*{max-width:44%;pointer-events:auto}
+.hero .eyebrow{color:#405661;font-size:.73rem;letter-spacing:.075em;display:flex;gap:9px;margin-bottom:20px;line-height:1.5}
+.hero .blue-dash{width:24px;height:3px;flex:none;transform:skewX(-40deg)}
+.hero h1{color:var(--ink);font-size:clamp(3.05rem,5.6vw,6.4rem);line-height:1.01;letter-spacing:-.05em;text-shadow:none;margin:0 0 26px;max-width:44%;overflow-wrap:normal}
+.hero-bottom{display:block;max-width:40%}
+.hero-bottom>p{color:#40515d;line-height:1.6;margin:0 0 25px;font-size:clamp(.95rem,1.15vw,1.15rem)}
+.hero-actions{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px}
+.hero-actions .button{background:var(--blue);color:#fff;min-height:53px;border:0;padding:14px 19px;clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%)}
+.hero-secondary{background:transparent;border:0;border-bottom:1px solid #9aa4a9;color:#243844;padding:10px 0;min-height:44px}
+.hero-secondary:hover{background:transparent;color:var(--blue);border-color:var(--blue)}
+.hero .scroll-cue{display:none}
+.hero h1 em,.section-heading h2 em,.page-hero h1 em,.performance h2 em,.cta h2 em{color:inherit;text-shadow:none}
+.section-heading h2,.page-hero h1,.performance h2,.technology h2{letter-spacing:-.035em}
+.section-heading .eyebrow,.page-hero .eyebrow,.technology .eyebrow{color:#9db3c4}
+.section-heading .eyebrow::before,.page-hero .eyebrow::before{content:"";display:inline-block;height:3px;width:19px;background:var(--blue);transform:skewX(-40deg);flex:none}
+.proof{background:#19252d;border-color:#43535e}
+.metric sup{color:#75abef}
+.metric{border-color:#43535e}
+.engineering-section{padding-block:clamp(44px,6vw,86px)}
+.integrated-overview{gap:clamp(20px,4vw,60px);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.integrated-visual{border:0;min-height:310px;clip-path:polygon(0 0,calc(100% - 46px) 0,100% 46px,100% 100%,0 100%)}
+.integrated-visual img{filter:saturate(.72)}
+.system-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+.system-tile{background:transparent;border:0;border-top:1px solid #54616a;padding:16px 3px}
+.system-tile:hover,.system-tile:focus-visible{background:#263641;border-color:#8fb6e7}
+.tile-icon{color:#a8bad0}.tile-arrow{color:#7cabed}
+.tile-label small{color:#c8d0d6}
+.integrated-footer .button.outline{border:1px solid #8d9ba4}
+.project-band,.technology{background:var(--paper);color:var(--ink)}
+.project-band .section-heading h2 em{color:inherit}
+.project-band .section-heading .eyebrow,.technology .eyebrow{color:#4a626d}
+.project-band .case-card{background:transparent;border:0;border-top:1px solid #a2afb6}
+.project-band .case-copy{padding:18px 0;gap:8px}
+.project-band .case-media{clip-path:polygon(0 0,calc(100% - 25px) 0,100% 25px,100% 100%,0 100%)}
+.project-band .case-media img{filter:none}
+.industry-card{background:transparent;border:0;border-top:1px solid #53616b}
+.industry-copy{padding:20px 0}
+.industry-media{clip-path:polygon(0 0,calc(100% - 25px) 0,100% 25px,100% 100%,0 100%)}
+.industry-media img{filter:saturate(.65)}
+.industry-copy .button{width:auto}
+.performance img{filter:saturate(.55) contrast(1.04)}
+.performance-shade{background:linear-gradient(90deg,#101820f5 0%,#101820e8 42%,#10182070 100%)}
+.cta{background:var(--blue-dark)}
+.cta:before{width:clamp(130px,26vw,400px);height:100%;inset:0 0 0 auto;transform:none;border:0;background:#ffffff0c;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.cta .button.white{clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%)}
+.portfolio-card,.credential-card{background:transparent;border:0;border-top:1px solid #53616b}
+.portfolio-icon{background:transparent;border:0;color:#9db3c4}
+.footer{background:#101820}
+@media(min-width:651px) and (max-width:1024px){
+ .hero h1{font-size:clamp(2.65rem,5.6vw,4.1rem)}
+ .hero-content{padding:42px 0}
+ .hero-content>*{max-width:43%}
+ .integrated-overview{grid-template-columns:1fr}
+ .integrated-visual{min-height:0}
+}
+@media(max-width:650px){
+ body:has(.hero) .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;overflow:hidden}
+ .hero .hero-content{order:0;width:calc(100% - 2*var(--gutter));padding:32px 0 25px;text-align:left;margin-inline:auto;pointer-events:auto}
+ .hero .hero-content>*{max-width:none}
+ body:has(.hero) .hero h1{font-size:clamp(2.35rem,10.4vw,3.35rem);line-height:1.02;letter-spacing:-.045em;text-align:left;max-width:100%;margin:0 0 15px}
+ body:has(.hero) .hero .eyebrow{justify-content:flex-start;margin:0 0 14px;font-size:.65rem}
+ .hero-bottom{max-width:none;text-align:left}
+ .hero-bottom>p{font-size:.92rem;line-height:1.55;margin:0 0 17px;max-width:100%;text-align:left}
+ .hero-actions{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:8px 15px;width:100%}
+ .hero-actions .button{width:auto;min-height:48px;padding:12px 15px;flex:none;font-size:.85rem}
+ .hero .hero-secondary{min-height:44px;display:inline-flex;width:auto;border:0;font-size:.82rem;padding:7px 0}
+ .hero .hero-media{position:relative;z-index:0;order:1;inset:auto;height:clamp(160px,43vw,220px);width:100%;clip-path:polygon(32px 0,100% 0,100% 100%,0 100%,0 32px)}
+ .hero .hero-media img{object-fit:cover;object-position:75% 53%;transform:none}
+ .hero .hero-shade,.signature-edge{display:none}
+ .hero .hero-media::after{position:absolute;content:"";left:0;top:0;width:32px;height:32px;background:var(--blue);clip-path:polygon(0 0,100% 0,0 100%)}
+ body:has(.hero) .section-heading>div,body:has(.hero) .section-heading h2,body:has(.hero) .technology h2{text-align:left;margin-left:0}
+ body:has(.hero) .section-heading h2,body:has(.hero) .technology h2{font-size:clamp(1.7rem,7.2vw,2rem);letter-spacing:-.035em}
+ .integrated-overview{grid-template-columns:1fr;gap:12px}
+ .integrated-visual{min-height:0;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%)}
+ .system-tile{border-top:0;border-bottom:1px solid #54616a;padding:10px 0}
+ .integrated-footer .button.outline{border:0;text-decoration:underline}
+ .industry-section{border-top:0}
+ .sector-row{border-color:#54616a}
+ .sector-row small{color:#cbd4da}
+ body:has(.hero) .project-proof .case-card:first-child .case-media{border-radius:0}
+ .portfolio-card{border-bottom:1px solid #53616b}
+ .portfolio-card-top .portfolio-icon{background:transparent}
+ .cta .button.white{color:#17232f}
+ body:has(.hero) .performance-content h2{text-align:left}
+ .mobile-benefit-line{text-align:left}
+}
