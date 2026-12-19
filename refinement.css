@@ -125,3 +125,24 @@
  .contact-experience .diagnostic-steps .step-mobile-copy{align-items:flex-start;text-align:left;gap:3px}
  .contact-experience .diagnostic-steps .step-mobile-copy>span{text-wrap:initial}
 }
+
+
+/* V6.15.3 — desktop process uses the available vertical space with icon-led rows. */
+@media(min-width:651px){
+ .contact-experience .diagnostic-steps ol{grid-template-columns:minmax(0,1fr);gap:0}
+ .contact-experience .diagnostic-steps li{flex-direction:row;align-items:center;text-align:left;gap:18px;padding:15px 0;border-bottom:1px solid #354653}
+ .contact-experience .diagnostic-steps li:first-child{padding-top:0}
+ .contact-experience .diagnostic-steps li:last-child{border-bottom:0;padding-bottom:0}
+ .contact-experience .diagnostic-steps .step-mobile-icon{width:64px;height:64px}
+ .contact-experience .diagnostic-steps .step-mobile-icon svg{width:34px;height:34px}
+ .contact-experience .diagnostic-steps .step-mobile-copy{align-items:flex-start;text-align:left;gap:5px}
+ .contact-experience .diagnostic-steps .step-mobile-copy strong{font-size:1.1875rem;line-height:1.25}
+ .contact-experience .diagnostic-steps .step-mobile-copy>span{font-size:1rem;line-height:1.5;text-wrap:initial}
+}
+@media(min-width:651px) and (max-width:1000px){
+ .contact-experience .diagnostic-steps li{gap:14px;padding:12px 0}
+ .contact-experience .diagnostic-steps .step-mobile-icon{width:52px;height:52px}
+ .contact-experience .diagnostic-steps .step-mobile-icon svg{width:29px;height:29px}
+ .contact-experience .diagnostic-steps .step-mobile-copy strong{font-size:1.0625rem}
+ .contact-experience .diagnostic-steps .step-mobile-copy>span{font-size:.9375rem}
+}

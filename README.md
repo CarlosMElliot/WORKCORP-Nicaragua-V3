@@ -134,3 +134,6 @@ Archived V6.15.0. The mobile diagnosis block now displays three equally spaced e
 
 ### V6.15.2 — contact typography and shared process iconography
 Archived V6.15.1. Desktop contact display heading is capped at 64px, the lead at 18px, and section headings are 22px. Balanced section spacing and extended the three diagnostic pictograms to desktop; compact icon rows on intermediate widths. Existing mobile layout, WhatsApp links and form are preserved.
+
+### V6.15.3 — spacious desktop diagnostic rows
+Archived V6.15.2. Desktop diagnostic steps are vertically stacked icon-led rows with 64px icons, 19px titles, 16px descriptions and subtle separators; tablets use a compact version. The three-column mobile design and all contact functions are unchanged.
