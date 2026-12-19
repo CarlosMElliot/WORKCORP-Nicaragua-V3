@@ -131,3 +131,6 @@ Archived V6.14.9. Mobile contact step numbers now use equal 36px circles and 16p
 
 ### V6.15.1 — compact mobile diagnostic pictograms
 Archived V6.15.0. The mobile diagnosis block now displays three equally spaced engineering-style icons with concise titles and descriptions. Desktop retains the original ordered steps, wording and layout.
+
+### V6.15.2 — contact typography and shared process iconography
+Archived V6.15.1. Desktop contact display heading is capped at 64px, the lead at 18px, and section headings are 22px. Balanced section spacing and extended the three diagnostic pictograms to desktop; compact icon rows on intermediate widths. Existing mobile layout, WhatsApp links and form are preserved.

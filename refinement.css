@@ -98,3 +98,30 @@
  .contact-experience .diagnostic-steps .step-mobile-copy strong{font-size:clamp(.8125rem,3.7vw,.9375rem);font-weight:700;line-height:1.25;letter-spacing:-.02em;color:#f4f7fa;max-width:100%;overflow-wrap:anywhere}
  .contact-experience .diagnostic-steps .step-mobile-copy>span{font-size:clamp(.8125rem,3.6vw,.875rem);line-height:1.45;color:#cbd6e1;max-width:100%;text-wrap:balance}
 }
+
+
+/* V6.15.2 — consistent contact hierarchy and semantic icons across viewports. */
+@media(min-width:651px){
+ .contact-experience .contact-info h1{font-size:clamp(2.6rem,4vw,4rem);line-height:1.08;margin:16px 0 24px}
+ .contact-experience .contact-info .contact-lead{font-size:clamp(1rem,1.4vw,1.125rem);line-height:1.65;margin-bottom:32px;max-width:36ch}
+ .contact-experience .contact-quick,.contact-experience .diagnostic-steps{padding-top:24px}
+ .contact-experience .contact-quick h2,.contact-experience .diagnostic-steps h2{font-size:1.375rem;line-height:1.3;margin-bottom:16px}
+ .contact-experience .diagnostic-steps{margin-top:32px}
+ .contact-experience .diagnostic-steps h2{margin-bottom:24px}
+ .contact-experience .diagnostic-steps ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start;margin:0}
+ .contact-experience .diagnostic-steps li{flex-direction:column;align-items:center;justify-content:flex-start;min-width:0;gap:12px;text-align:center}
+ .contact-experience .diagnostic-steps li::before{content:none;display:none}
+ .contact-experience .diagnostic-steps .step-desktop{display:none}
+ .contact-experience .diagnostic-steps .step-mobile-icon{display:grid;place-items:center;width:52px;height:52px;flex:none;background:#16334d;border:1px solid #345576;border-radius:6px;color:#83bbff}
+ .contact-experience .diagnostic-steps .step-mobile-icon svg{width:29px;height:29px;display:block}
+ .contact-experience .diagnostic-steps .step-mobile-copy{display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center;min-width:0;width:100%}
+ .contact-experience .diagnostic-steps .step-mobile-copy strong{font-size:1rem;font-weight:700;line-height:1.25;letter-spacing:-.015em;color:#f4f7fa;max-width:100%;overflow-wrap:anywhere}
+ .contact-experience .diagnostic-steps .step-mobile-copy>span{font-size:.9375rem;line-height:1.45;color:#cbd6e1;max-width:100%;text-wrap:balance}
+}
+/* Two-column contact layouts on tablets require a compact, readable process list. */
+@media(min-width:651px) and (max-width:1000px){
+ .contact-experience .diagnostic-steps ol{grid-template-columns:minmax(0,1fr);gap:14px}
+ .contact-experience .diagnostic-steps li{flex-direction:row;text-align:left;align-items:center;gap:14px}
+ .contact-experience .diagnostic-steps .step-mobile-copy{align-items:flex-start;text-align:left;gap:3px}
+ .contact-experience .diagnostic-steps .step-mobile-copy>span{text-wrap:initial}
+}
