@@ -113,3 +113,6 @@ V6.14.3 archived. Normalized WhatsApp number type to the action scale (15px on p
 
 ### V6.14.5 — consistent desktop contact hierarchy
 Archived V6.14.4. Balanced the desktop contact display heading and lead, set phone labels to the normal action scale, unified the number markers with mobile, and arranged diagnostic steps in three equal columns when space permits. Mobile remains unchanged.
+
+### V6.14.6 — stacked desktop diagnostic steps
+Archived V6.14.5. On desktop, three horizontal number-and-description rows are stacked vertically with consistent left alignment and spacing. The mobile number-above-copy layout and all other refinements remain unchanged.
