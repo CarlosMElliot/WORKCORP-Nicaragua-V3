@@ -73,3 +73,19 @@
  .contact-experience .diagnostic-steps li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;line-height:1.5}
  .contact-experience .diagnostic-steps li::before{width:28px;min-width:28px;height:28px;font-size:.8rem}
 }
+
+/* V6.14.5 — desktop contact uses the same visual hierarchy as the phone layout. */
+@media(min-width:651px){
+ .contact-experience .contact-info h1{font-size:clamp(2.6rem,4.3vw,4.25rem);line-height:1.08}
+ .contact-experience .contact-info .contact-lead{font-size:clamp(1rem,1.25vw,1.125rem);line-height:1.65}
+ .contact-experience .whatsapp-link{font-size:1rem;min-height:54px;padding-block:12px;gap:12px}
+ .contact-experience .whatsapp-link>span{font-size:1rem;font-weight:650;line-height:1.35}
+ .contact-experience .whatsapp-mark{width:21px;height:21px}
+ .contact-experience .diagnostic-steps ol{display:grid;grid-template-columns:1fr;gap:18px}
+ .contact-experience .diagnostic-steps li{flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:8px;font-size:1rem;line-height:1.5}
+ .contact-experience .diagnostic-steps li::before{width:28px;min-width:28px;height:28px;font-size:.8rem}
+}
+@media(min-width:1050px){
+ .contact-experience .diagnostic-steps ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .contact-experience .diagnostic-steps li{font-size:.9375rem;line-height:1.5}
+}

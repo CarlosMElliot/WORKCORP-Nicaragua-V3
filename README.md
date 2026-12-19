@@ -110,3 +110,6 @@ Archived V6.14.2. Project overview uses the original JPEG photographs extracted 
 
 ### V6.14.4 — refined mobile contact hierarchy
 V6.14.3 archived. Normalized WhatsApp number type to the action scale (15px on phones, 16px on desktop) rather than the inherited arrow scale. On phones, each diagnostic step has a centered compact number above its text. Desktop step layout and all contact links and form behavior retained.
+
+### V6.14.5 — consistent desktop contact hierarchy
+Archived V6.14.4. Balanced the desktop contact display heading and lead, set phone labels to the normal action scale, unified the number markers with mobile, and arranged diagnostic steps in three equal columns when space permits. Mobile remains unchanged.
