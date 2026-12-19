@@ -157,7 +157,9 @@
  .about-intro h1{margin:12px auto 22px}
  .about-editorial .about-intro p.about-lead{font-size:var(--about-copy);line-height:var(--about-copy-leading);margin:0 auto 26px}
  .about-intro .button{min-height:50px}
- .about-project figcaption{padding-top:16px;gap:10px}
+ .about-project figcaption{width:100%;grid-template-columns:minmax(0,1fr);justify-content:center;justify-items:center;padding-top:16px;gap:10px}
+ .about-project figcaption>div{width:100%;min-width:0;text-align:center}
+ .about-project figcaption>.text-link{display:inline-flex;width:max-content;max-width:100%;justify-self:center;align-self:center;margin-inline:auto;justify-content:center}
  .about-project figcaption strong{font-size:1rem}
  .about-project figcaption p{font-size:.875rem!important}
  .about-trust{padding:28px 0 20px}

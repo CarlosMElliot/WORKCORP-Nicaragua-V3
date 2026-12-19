@@ -116,3 +116,6 @@ Archived V6.14.4. Balanced the desktop contact display heading and lead, set pho
 
 ### V6.14.6 — stacked desktop diagnostic steps
 Archived V6.14.5. On desktop, three horizontal number-and-description rows are stacked vertically with consistent left alignment and spacing. The mobile number-above-copy layout and all other refinements remain unchanged.
+
+### V6.14.7 — centered mobile About project caption
+Archived V6.14.6. The featured hospital project caption uses a full-width single grid column, keeping its title, description and project link on the same center axis as the photograph. Desktop and statistics remain unchanged.
