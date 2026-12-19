@@ -106,7 +106,12 @@ if(brandWindow&&brandMotion){
   const observer=new IntersectionObserver(entries=>{inView=entries.some(e=>e.isIntersecting);syncBrand()},{threshold:.1});
   observer.observe(brandWindow);
  }else{inView=true}
- brandMotion.addEventListener('click',()=>{userPaused=!userPaused;syncBrand()});
+ const toggleBrandMotion=()=>{userPaused=!userPaused;syncBrand()};
+ brandMotion.addEventListener('click',toggleBrandMotion);
+ // Pointer hit-testing belongs to individual logo tiles; the invisible button still handles keyboard activation.
+ brandWindow.addEventListener('click',event=>{
+  if(event.target!==brandMotion&&desktop.matches&&!reduced.matches)toggleBrandMotion();
+ });
  reduced.addEventListener('change',syncBrand);
  desktop.addEventListener('change',syncBrand);
  document.addEventListener('visibilitychange',syncBrand);

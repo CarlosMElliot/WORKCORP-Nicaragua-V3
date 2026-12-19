@@ -18,8 +18,8 @@ def layout(title,desc,active,body):
 
  links=''.join(f'<a href="{href}" {"aria-current=page" if href==active else ""}>{label}</a>' for href,label in nav)
  social=''.join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{n}</a>' for u,n in socials)
- page_css='<link rel="stylesheet" href="about.css?v=6.14.7">' if active=="nosotros.html" else '<link rel="stylesheet" href="portfolio.css?v=6.14.1">' if active in ("index.html","proyectos.html") or "service-showcase" in body else ""
- app_version="6.14.3" if active in ("index.html","contacto.html") else "6.12"
+ page_css='<link rel="stylesheet" href="about.css?v=6.14.7">' if active=="nosotros.html" else '<link rel="stylesheet" href="portfolio.css?v=6.16.1">' if active=="index.html" else '<link rel="stylesheet" href="portfolio.css?v=6.14.1">' if active=="proyectos.html" or "service-showcase" in body else ""
+ app_version="6.16.1" if active=="index.html" else "6.14.3" if active=="contacto.html" else "6.12"
  motion_script='<script type="module" src="page-motion.js?v=6.16.0"></script>' if active in ("nosotros.html","proyectos.html","contacto.html") or (active=="servicios.html" and "class=\"service-showcase\"" in body) else ""
  header_css_version="6.14.9"
  refinement_css='<link rel="stylesheet" href="refinement.css?v=6.14.9">' if active=="index.html" else '<link rel="stylesheet" href="refinement.css?v=6.15.3">' if active=="contacto.html" else '<link rel="stylesheet" href="refinement.css?v=6.14.6">' if active=="proyectos.html" else ""

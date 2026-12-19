@@ -140,3 +140,6 @@ Archived V6.15.2. Desktop diagnostic steps are vertically stacked icon-led rows 
 
 ### V6.16.0 — interior page motion
 Archived V6.15.3. Added short, one-time viewport-triggered entrance motion to About, Solutions, Projects and Contact: subtle rises on text and content, photographic scale-settle and diagnostic icon accents. No layout shifts, looping motion, hidden content or animated form controls; respects reduced-motion and settles immediately on focus. Other pages are unchanged.
+
+### V6.16.1 — original brand colors on hover
+Archived V6.16.0. Homepage brand logos remain grayscale by default and individually reveal their source colors on hover. The marquee still pauses on hover and retains click and keyboard pause/resume. Mobile and reduced-motion layouts are preserved.
