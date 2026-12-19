@@ -128,3 +128,6 @@ Archived V6.14.8. Restored the former hero navbar (left-aligned links, outlined 
 
 ### V6.15.0 — mobile diagnostic step hierarchy
 Archived V6.14.9. Mobile contact step numbers now use equal 36px circles and 16px tabular numerals, matching the step text scale, with consistent centered spacing. Desktop layout remains unchanged.
+
+### V6.15.1 — compact mobile diagnostic pictograms
+Archived V6.15.0. The mobile diagnosis block now displays three equally spaced engineering-style icons with concise titles and descriptions. Desktop retains the original ordered steps, wording and layout.
