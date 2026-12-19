@@ -65,8 +65,8 @@
  .contact-experience .whatsapp-mark{width:21px;height:21px}
  .contact-experience .whatsapp-link{min-height:52px;padding-block:11px;gap:10px}
  .contact-experience .diagnostic-steps ol{gap:18px;margin:0 auto}
- .contact-experience .diagnostic-steps li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;line-height:1.5}
- .contact-experience .diagnostic-steps li::before{width:28px;min-width:28px;height:28px;font-size:.8rem}
+ .contact-experience .diagnostic-steps li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;font-size:1rem;line-height:1.5}
+ .contact-experience .diagnostic-steps li::before{width:36px;min-width:36px;height:36px;flex:none;font-size:1rem;line-height:1;font-variant-numeric:tabular-nums}
 }
 
 /* V6.14.5 — desktop contact uses the same visual hierarchy as the phone layout. */

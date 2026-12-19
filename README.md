@@ -125,3 +125,6 @@ Archived V6.14.7. The home page now inherits the exact shared desktop header des
 
 ### V6.14.9 — original campaign navbar across desktop
 Archived V6.14.8. Restored the former hero navbar (left-aligned links, outlined diagnosis action, no separate header logo) and applied it to all desktop pages. Home keeps its overlay and compact scroll state; interior pages use a stable translucent sticky header. Existing mobile layouts are unchanged.
+
+### V6.15.0 — mobile diagnostic step hierarchy
+Archived V6.14.9. Mobile contact step numbers now use equal 36px circles and 16px tabular numerals, matching the step text scale, with consistent centered spacing. Desktop layout remains unchanged.
