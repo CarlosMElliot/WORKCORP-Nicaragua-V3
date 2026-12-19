@@ -122,3 +122,6 @@ Archived V6.14.6. The featured hospital project caption uses a full-width single
 
 ### V6.14.8 — unified desktop navigation
 Archived V6.14.7. The home page now inherits the exact shared desktop header design, with matching logo, link positions, CTA, height, translucency and progress indicator. Its existing fixed positioning and hero content remain; the mobile home keeps its hamburger-only header.
+
+### V6.14.9 — original campaign navbar across desktop
+Archived V6.14.8. Restored the former hero navbar (left-aligned links, outlined diagnosis action, no separate header logo) and applied it to all desktop pages. Home keeps its overlay and compact scroll state; interior pages use a stable translucent sticky header. Existing mobile layouts are unchanged.

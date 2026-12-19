@@ -1,7 +1,5 @@
 /* V6.14.3 — transparent navigation, authentic photography, contact conversion. */
 @media(min-width:651px){
- /* Desktop home uses the shared header design; fixed positioning preserves the hero overlay. */
- body:has(.hero) .header{position:fixed;inset:0 0 auto}
  body:has(.hero) main [id]{scroll-margin-top:95px}
 }
 /* Keep both panoramic hospital photographs in their native proportions. */
