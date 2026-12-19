@@ -1076,13 +1076,6 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
  .hero-mobile-title,.hero-mobile-deck{display:inline}
 }
 @media(min-width:651px){
- body:has(.hero) .header{position:absolute;inset:0 0 auto;background:linear-gradient(180deg,#07111bea 0%,#07111b9c 75%,transparent);backdrop-filter:none;-webkit-backdrop-filter:none;border:0}
- body:has(.hero) .header .nav-shell{min-height:93px}
- body:has(.hero) .header nav a{color:#d9e2ec}
- body:has(.hero) .header nav a[aria-current],body:has(.hero) .header nav a:hover{color:#fff}
- body:has(.hero) .header .nav-cta{background:transparent;border:1px solid #a7ccff8c;color:#fff}
- body:has(.hero) .header .nav-cta:hover{background:#075dd4;border-color:#075dd4}
- body:has(.hero) .reading-progress{display:none}
  body:has(.hero) .hero{display:flex;align-items:center;min-height:clamp(610px,91svh,950px);color:#fff;background:#07111b}
  .hero .hero-media{inset:0;clip-path:none;background:#07111b;z-index:-2}
  .hero .hero-media img{width:100%;height:100%;object-fit:cover;object-position:69% 50%;filter:saturate(.9) contrast(1.06);transform:scale(1.025) translateY(var(--parallax,0px))}
@@ -1163,9 +1156,6 @@ p{font-weight:400;letter-spacing:normal;text-wrap:pretty}
 .hero .hero-cinematic::after{display:none}
 @media(min-width:651px){
  body:has(.hero) .hero{min-height:clamp(590px,83svh,850px);background:#101820}
- body:has(.hero) .header{position:relative;inset:auto;background:#101820;border-bottom:1px solid #33434d}
- body:has(.hero) .header .nav-shell{min-height:82px}
- body:has(.hero) .header .nav-cta{border-color:#6a879b}
  body:has(.hero) .hero-content{padding:66px 0;width:min(var(--max),100% - 2*var(--gutter));z-index:1}
  .hero .hero-content h1{max-width:43%;font-size:clamp(2.35rem,4.05vw,5.15rem);line-height:1.06;letter-spacing:-.047em;text-shadow:none;margin-bottom:25px;text-wrap:balance}
  .hero .hero-content h1 br{display:none}
@@ -1239,11 +1229,6 @@ body:has(.hero) .hero{background:#090f17}
 .hero .hero-cinematic .hero-frame{filter:none}
 .hero .hero-shade{pointer-events:none}
 @media(min-width:651px){
- body:has(.hero) .header{position:absolute;inset:0 0 auto;background:linear-gradient(180deg,#090f17ed,transparent);border:0}
- body:has(.hero) .header .nav-shell{min-height:88px;justify-content:flex-end;gap:clamp(18px,4vw,76px)}
- body:has(.hero) .header .logo{display:none}
- body:has(.hero) .header nav{margin-right:auto}
- body:has(.hero) .header .nav-cta{border-color:#738fa9;background:#090f1745}
  body:has(.hero) .hero{min-height:clamp(670px,90svh,930px)}
  body:has(.hero) .hero-content{padding:115px 0 65px;position:relative;z-index:1}
  body:has(.hero) .hero .mobile-hero-logo{display:block;width:clamp(105px,10vw,150px);height:auto;object-fit:contain;margin:0 0 26px;filter:none}

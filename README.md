@@ -119,3 +119,6 @@ Archived V6.14.5. On desktop, three horizontal number-and-description rows are s
 
 ### V6.14.7 — centered mobile About project caption
 Archived V6.14.6. The featured hospital project caption uses a full-width single grid column, keeping its title, description and project link on the same center axis as the photograph. Desktop and statistics remain unchanged.
+
+### V6.14.8 — unified desktop navigation
+Archived V6.14.7. The home page now inherits the exact shared desktop header design, with matching logo, link positions, CTA, height, translucency and progress indicator. Its existing fixed positioning and hero content remain; the mobile home keeps its hamburger-only header.

@@ -1,12 +1,9 @@
 /* V6.14.3 — transparent navigation, authentic photography, contact conversion. */
 @media(min-width:651px){
- body:has(.hero) .header{position:fixed;inset:0 0 auto;transition:background .22s,backdrop-filter .22s;z-index:60}
- body:has(.hero) .header.is-scrolled{background:rgba(12,21,30,.88);border-bottom:1px solid #8197b12e;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
- body:has(.hero) .header.is-scrolled .nav-shell{min-height:72px}
- body:has(.hero) .header.is-scrolled .nav-cta{background:#0b1526c9}
- body:has(.hero) main [id]{scroll-margin-top:92px}
+ /* Desktop home uses the shared header design; fixed positioning preserves the hero overlay. */
+ body:has(.hero) .header{position:fixed;inset:0 0 auto}
+ body:has(.hero) main [id]{scroll-margin-top:95px}
 }
-@media(prefers-reduced-motion:reduce){body:has(.hero) .header{transition:none}}
 /* Keep both panoramic hospital photographs in their native proportions. */
 .project-showcase .showcase-case-photo{align-self:center;aspect-ratio:auto;background:transparent}
 .project-showcase .showcase-case-photo>img{width:100%;height:auto;object-fit:contain}
