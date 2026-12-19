@@ -107,3 +107,6 @@ V6.14.1 retained as a rollback point. Removed the header diagnosis button at pho
 
 ### V6.14.3 — portfolio photographs, glass navigation, contact
 Archived V6.14.2. Project overview uses the original JPEG photographs extracted directly from portfolio pages 24–25, without resampling or generative reconstruction; the hospital panoramas are stacked at native aspect ratio. The desktop homepage has a fixed translucent header on scroll, preserving its initial hero overlay. The contact page now uses a focused diagnostic offer, two explicitly labeled WhatsApp links, a high-contrast contact form and a separate contact/location band. Form field names, API and honest email fallback are preserved.
+
+### V6.14.4 — refined mobile contact hierarchy
+V6.14.3 archived. Normalized WhatsApp number type to the action scale (15px on phones, 16px on desktop) rather than the inherited arrow scale. On phones, each diagnostic step has a centered compact number above its text. Desktop step layout and all contact links and form behavior retained.
