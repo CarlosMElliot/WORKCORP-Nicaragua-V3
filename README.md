@@ -137,3 +137,6 @@ Archived V6.15.1. Desktop contact display heading is capped at 64px, the lead at
 
 ### V6.15.3 — spacious desktop diagnostic rows
 Archived V6.15.2. Desktop diagnostic steps are vertically stacked icon-led rows with 64px icons, 19px titles, 16px descriptions and subtle separators; tablets use a compact version. The three-column mobile design and all contact functions are unchanged.
+
+### V6.16.0 — interior page motion
+Archived V6.15.3. Added short, one-time viewport-triggered entrance motion to About, Solutions, Projects and Contact: subtle rises on text and content, photographic scale-settle and diagnostic icon accents. No layout shifts, looping motion, hidden content or animated form controls; respects reduced-motion and settles immediately on focus. Other pages are unchanged.
